@@ -404,20 +404,68 @@ nav .logo .mark{flex:none;color:var(--ink)}
 .tx{display:grid;grid-template-columns:56px repeat(3,minmax(0,1fr));gap:4px;font-size:13px;color:var(--mute);padding-left:2px}
 @media(max-width:600px){.tr,.tx{grid-template-columns:repeat(3,minmax(0,1fr))}.tn{grid-column:1/-1;font-size:15px;margin-top:6px}.tx{display:none}.seg{font-size:15px;padding:12px 10px;min-height:64px}}
 
+
+.stair{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.6vw,20px);align-items:start}
+.stair li{display:flex;flex-direction:column;gap:8px}
+.stair .sb{height:clamp(90px,10vw,140px);display:flex;align-items:flex-end;border-bottom:2px solid var(--ink);margin-bottom:6px}
+.stair .sb i{display:block;width:100%;max-width:72px;background:var(--ink);border-radius:5px 5px 0 0}
+.stair li:last-child .sb i{background:var(--red)}
+.stair .sn{font-size:15px;font-weight:800;color:var(--mute)}
+.stair b{font-size:16px;line-height:1.35;font-weight:700}
+@media(max-width:600px){.stair{grid-template-columns:minmax(0,1fr);gap:12px}.stair li{display:grid;grid-template-columns:1.4em 7.5em minmax(0,1fr);align-items:center;gap:10px}.stair .sb{order:3;height:12px;margin:0;border:0;background:var(--soft);border-radius:6px;overflow:hidden;align-items:stretch}.stair .sb i{height:100%!important;width:var(--w);max-width:none;border-radius:6px}.stair b{font-size:16px}}
+.mo .stair .sb i{transform:scaleY(0);transform-origin:bottom;transition:transform 1s cubic-bezier(.2,.7,.15,1) calc(var(--i,0)*130ms + 100ms)}
+.mo .stair.mo-on .sb i{transform:none}
+@media(max-width:600px){.mo .stair .sb i{transform:scaleX(0);transform-origin:left}.mo .stair.mo-on .sb i{transform:none}}
+.wins .ic{display:block;width:30px;height:30px;margin-bottom:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.wins .hl .ic{stroke:var(--red)}
+.mo .cmp .row:not(.now) i{transition:transform 3.6s cubic-bezier(.55,0,.75,.6) .2s}
+.mo .cmp .row.now i{transition:transform .55s cubic-bezier(.2,.9,.2,1) .2s}
+
+.tl2{margin-top:48px;--h:18}
+.ax2{position:relative;height:22px;margin-left:64px;font-size:14px;color:var(--mute)}
+.ax2 i{position:absolute;left:calc((var(--a) - 6)/var(--h)*100%);top:0;bottom:-150px;border-left:1px dashed var(--line);font-style:normal}
+.ax2 i span{position:absolute;left:0;transform:translateX(-50%);top:0;white-space:nowrap}
+.ax2 i:first-child span{transform:none}.ax2 i:last-child span{transform:translateX(-100%)}
+.r2{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;margin-top:12px}
+.rn{font-size:15px;color:var(--mute)}.r2.now .rn{color:var(--ink)}
+.lane{position:relative;height:56px}
+.sg{position:absolute;top:0;bottom:0;left:calc((var(--a) - 6)/var(--h)*100%);width:calc((var(--b) - var(--a))/var(--h)*100% - 4px);border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:15px;font-weight:600;overflow:hidden;white-space:nowrap}
+.sg.o{background:#e4e4e0;color:#4a4a46}.sg.g{background:#c9c9c4;color:#2a2a28}
+.sg.ot{background:repeating-linear-gradient(135deg,#bdbdb8 0 6px,#cfcfca 6px 12px);color:#2a2a28}
+.sg.w{background:var(--ink);color:var(--bg)}
+.sg.m{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.sg.r{background:var(--red);color:#fff}
+.tl2n{margin:14px 0 0 64px;font-size:15px;color:var(--mute)}
+@media(max-width:600px){
+.tl2{display:grid;grid-template-columns:44px 1fr 1fr;grid-template-rows:auto 400px auto;column-gap:8px}
+.ax2{grid-column:1;grid-row:2;height:auto;margin:0}
+.ax2 i{left:0;right:auto;top:calc((var(--a) - 6)/var(--h)*100%);bottom:auto;width:calc(100vw - 40px);border-left:0;border-top:1px dashed var(--line)}
+.ax2 i span{transform:translateY(-50%)!important;left:0;font-size:13px;background:var(--bg);padding-right:4px}
+.r2{grid-row:1/3;display:grid;grid-template-rows:auto 400px;grid-template-columns:none;margin:0;align-items:stretch}
+.r2:nth-of-type(2){grid-column:2}.r2.now{grid-column:3}
+.rn{text-align:center;padding-bottom:10px}
+.lane{height:auto}
+.sg{left:0;right:0;width:auto;top:calc((var(--a) - 6)/var(--h)*100%);height:calc((var(--b) - var(--a))/var(--h)*100% - 3px);bottom:auto;padding:0 8px;font-size:14px;white-space:normal;line-height:1.25}
+.tl2n{grid-column:1/-1;margin:14px 0 0}
+.tl2 .ax2{margin-top:calc(1.5em + 10px)}
+}
+.mo .tl2 .sg{clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*160ms)}
+.mo .tl2.mo-on .sg{clip-path:inset(0 0 0 0)}
+@media(max-width:600px){.mo .tl2 .sg{clip-path:inset(0 0 100% 0)}.mo .tl2.mo-on .sg{clip-path:inset(0 0 0 0)}}
 /* motion v9 */
 .mo .cmp .row i,.mo .rule .bar i,.mo .steps .m i{transform:scaleX(0);transform-origin:left center;transition:transform 1.2s cubic-bezier(.2,.7,.15,1) calc(var(--i,0)*140ms + 120ms)}
-.mo .in .row i,.mo .in .bar i,.mo .in .m i,.mo .steps.in .m i{transform:none}
+.mo .mo-on .row i,.mo .mo-on .bar i,.mo .mo-on .m i{transform:none}
 .mo .dots i{opacity:0;transform:scale(.3);transition:opacity .35s ease calc(var(--i,0)*9ms),transform .35s cubic-bezier(.3,1.6,.5,1) calc(var(--i,0)*9ms)}
-.mo .dots.in i{opacity:1;transform:none}
+.mo .dots.mo-on i{opacity:1;transform:none}
 .mo .tl .seg{opacity:0;transform:translateY(10px);transition:opacity .6s ease calc(var(--i,0)*110ms),transform .6s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*110ms)}
-.mo .tl.in .seg{opacity:1;transform:none}
+.mo .tl.mo-on .seg{opacity:1;transform:none}
 .mo .budget .m i{transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1) calc(var(--i,0)*60ms + 200ms)}
-.mo .budget.in .m i{transform:none}
+.mo .budget.mo-on .m i{transform:none}
 .mo .chart .n,.mo .chart .boss{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1) calc(var(--i,0)*45ms)}
 .mo .chart .e,.mo .chart text{opacity:0;transition:opacity .6s ease calc(var(--i,0)*45ms)}
-.mo .chart.in .n,.mo .chart.in .boss{transform:none}.mo .chart.in .e,.mo .chart.in text{opacity:1}
+.mo .chart.mo-on .n,.mo .chart.mo-on .boss{transform:none}.mo .chart.mo-on .e,.mo .chart.mo-on text{opacity:1}
 .mo .rise>*{opacity:0;transform:translateY(18px);transition:opacity .7s ease calc(var(--i,0)*90ms),transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*90ms)}
-.mo .rise.in>*{opacity:1;transform:none}
+.mo .rise.mo-on>*{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.mo *{transition:none!important;transform:none!important;opacity:1!important}}
 </style>
 </head>
@@ -474,8 +522,8 @@ nav .logo .mark{flex:none;color:var(--ink)}
 <div class="journey">
 <div class="jt"><span class="yr">그리고 지금</span><h2>AI를 쓸수록 자신감이 붙었습니다</h2>
 <p>2025년, 처음에는 네이버에서 검색하듯 궁금한 것을 찾아 달라고 묻는 게 전부였습니다. 그러다 엑셀 작업 중에 VBA(엑셀을 자동으로 움직이는 코드)를 AI에게 맡겼고, 손으로 하던 일이 눈에 띄게 줄었습니다. 그때 처음 생각했습니다. 이걸로 훨씬 많은 걸 할 수 있겠구나.</p></div>
-<ol class="steps" id="steps"></ol>
-<p class="jn">막대는 그때그때 느낀 자신감을 제가 스스로 매긴 점수입니다.</p>
+<ol class="stair" id="steps"></ol>
+<p class="jn">검색창처럼 쓰던 2025년에서 회사를 세운 2026년 12월까지, 막대는 그때그때 느낀 자신감을 제가 스스로 매긴 점수입니다.</p>
 </div>
 </div></section>
 
@@ -491,35 +539,36 @@ nav .logo .mark{flex:none;color:var(--ink)}
 <p class="note">같은 수준의 보고서를 기준으로 한 제 체감입니다. 업무 시간 전체를 잰 수치는 아직 없습니다.</p>
 </div>
 <div class="axes">
-<div class="ax"><h3 class="axh">일의 능률</h3><p class="axd">같은 일을 더 빨리, 더 정확하게</p>
+<div class="ax"><h3 class="axh">일의 능률</h3><p class="axd">같은 일을 더 빠르고 정확하게</p>
 <div class="wins">
-<div><b>11만 건</b><div class="dots" role="img" aria-label="작은 칸 110개. 한 칸이 지출 서류 1,000건"></div><small class="dl">한 칸 = 1,000건</small><h3>지출 서류 분석 프로그램</h3><p>한 해 11만 건의 지출 서류를 예산 집행 지침에 맞춰 점검하는 분석 도구를 만들었습니다. 업무 자료는 AI에 넣지 않고, 만드는 방법만 AI와 익혔습니다.</p></div>
-<div><b>대상</b><h3>사내 AI 경진대회&nbsp;· 2026년 9월</h3><p>공공 데이터 무료 API를 연결해 필요한 공공 서비스 정보를 찾아 주는 앱을 만들었습니다. 시범 운영을 거쳐 내년 사업화가 예정돼 있습니다.</p></div>
-<div><b>자동화</b><h3>매일 하던 반복 작업</h3><p>매일 반복하던 정리 작업을, AI에게 배운 수식과 자동화 방법으로 바꿨습니다.</p></div>
-<div><b>초안</b><h3>고칠 데가 적은 보고서</h3><p>보고서의 구성과 표현을 AI에게 배운 뒤로, 처음 쓰는 초안부터 고칠 곳이 눈에 띄게 줄었습니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 15.5h5M10 19h3"/><path d="M4 6v15h0"/></svg><b>11만 건</b><div class="dots" role="img" aria-label="작은 칸 110개. 한 칸이 지출 서류 1,000건"></div><small class="dl">한 칸 = 1,000건</small><h3>지출 서류 점검 도구</h3><p>한 해 11만 건의 지출 서류를 예산 집행 지침에 맞춰 걸러 내는 도구를 만들었습니다. 업무 자료는 AI에 넣지 않고, 만드는 방법만 AI에게 배웠습니다.</p></div>
+<div class="hl"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5v1.5A3 3 0 0 0 8 10.5M16 6h3v1.5a3 3 0 0 1-3 3"/><path d="M12 13v4M8.5 20h7M10 17h4v3h-4z"/></svg><b>대상</b><h3>사내 AI 경진대회&nbsp;· 2026년 9월</h3><p>공공 데이터 API로, 필요한 공공 서비스를 찾아 주는 앱을 만들었습니다. 시범 운영을 거쳐 내년에 정식 서비스로 이어질 예정입니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/><path d="M9.5 12l1.8 1.8L15 10"/></svg><b>자동화</b><h3>손으로 하던 반복 작업</h3><p>매일 손으로 옮기고 맞추던 정리 작업을, AI에게 배운 수식과 자동화로 바꿨습니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19l1-4L16 5l3 3L9 18z"/><path d="M14 7l3 3"/><path d="M5 21h14"/></svg><b>초안</b><h3>짜임새가 잡힌 첫 초안</h3><p>보고서의 구성과 문장을 AI에게 배운 뒤로, 첫 초안부터 논리와 흐름이 잡혀 나옵니다.</p></div>
 </div></div>
-<div class="ax"><h3 class="axh">삶의 확장</h3><p class="axd">예전엔 생각도 못 하던 일을 혼자서</p>
+<div class="ax"><h3 class="axh">삶의 확장</h3><p class="axd">혼자서는 엄두 못 내던 일까지</p>
 <div class="wins">
-<div><b>앱 2개</b><h3>퇴근 후 만든 서비스</h3><p>우쿨렐레 연습 앱과 식물 노트. 코드를 배운 적 없이, 무엇을 만들지 설명하고 결정하는 일로 만들었습니다.</p></div>
-<div><b>가족</b><h3>우리 집 가계부</h3><p>가족이 함께 쓰는 가계부 정리를 반자동으로 바꿨습니다. 분석은 쉬워지고 드는 시간은 크게 줄었습니다.</p></div>
-<div><b>회사 1개</b><h3>AI 직원 열다섯 명의 회사</h3><p>정관과 결재 규칙으로 움직이는 회사를 세우고, 앱과 인스타툰까지 만들고 있습니다.</p></div>
-<div><b>아침·저녁</b><h3>다시 생긴 제 시간</h3><p>출근 전에는 운동과 우쿨렐레, 퇴근 후에는 아내와 보내는 시간과 공부. 일 말고 제 삶이라고 부를 시간이 생겼습니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg><b>앱 2개</b><h3>퇴근 후에 만든 앱</h3><p>우쿨렐레 연습 앱과 식물 노트. 코드를 배운 적은 없지만, 무엇을 만들지 정하고 설명하는 것으로 완성했습니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg><b>가족</b><h3>함께 쓰는 가계부</h3><p>가족이 같이 쓰는 가계부를 반자동으로 정리합니다. 한 달 씀씀이가 한눈에 보이고, 정리하는 시간은 크게 줄었습니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v4M5 16v-3h14v3M12 11v5"/></svg><b>회사 1개</b><h3>AI 직원 열다섯 명의 회사</h3><p>정관과 결재 규칙으로 움직이는 회사를 세웠습니다. 앱과 인스타툰도 이 회사에서 만듭니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="10" r="3.2"/><path d="M9 3.5v1.5M9 15v1.5M2.5 10H4M14 10h1.5M4.4 5.4l1 1M12.6 13.6l1 1M4.4 14.6l1-1M12.6 6.4l1-1"/><path d="M20 15.5a4.5 4.5 0 1 1-4.5-5.5 3.5 3.5 0 0 0 4.5 5.5z"/></svg><b>아침·저녁</b><h3>야근이 하던 자리에 다른 일과</h3><p>출근 전에는 운동과 우쿨렐레, 퇴근 후에는 아내와의 저녁과 회사 일. 야근과 밀린 일로 채우던 시간에 하고 싶던 일이 들어왔습니다.</p></div>
 </div></div>
 </div>
 </div></section>
 
 <section class="band daysec" id="day"><div class="in">
 <p class="k">요즘 하루</p>
-<h2>반복 작업에 쌓여 있던 시간이<br>조금씩 제 것이 됐습니다</h2>
-<div class="tl" role="img" aria-label="하루를 아침, 낮, 저녁으로 나눈 비교. 예전에는 출근 준비, 업무, 밀린 일. 지금은 운동과 우쿨렐레, 본업, 가족과 AI 공부.">
-<div class="tr"><span class="tn">예전</span><div class="seg o">출근 준비</div><div class="seg o">업무</div><div class="seg o">밀린 일</div></div>
-<div class="tr now"><span class="tn">지금</span><div class="seg m">운동·우쿨렐레</div><div class="seg w">본업</div><div class="seg m">가족·AI 공부</div></div>
-<div class="tx"><span></span><span>아침</span><span>낮</span><span>저녁</span></div>
+<h2>야근으로 채우던 저녁이<br>다른 일과로 바뀌었습니다</h2>
+<div class="tl2" role="img" aria-label="오전 6시부터 밤 12시까지의 하루 비교. 예전에는 7시부터 9시 출근 준비, 9시부터 18시 업무, 18시부터 23시 야근과 밀린 일. 지금은 6시부터 8시 운동과 우쿨렐레, 9시부터 18시 본업, 19시부터 20시 반 아내와 저녁, 20시 반부터 23시 오프더클락.">
+<div class="ax2"><i style="--a:6"><span>6시</span></i><i style="--a:9"><span>9시</span></i><i style="--a:12"><span>12시</span></i><i style="--a:15"><span>15시</span></i><i style="--a:18"><span>18시</span></i><i style="--a:21"><span>21시</span></i><i style="--a:24"><span>24시</span></i></div>
+<div class="r2"><b class="rn">예전</b><div class="lane"><div class="sg o" style="--a:7;--b:9"><span>출근 준비</span></div><div class="sg g" style="--a:9;--b:18"><span>업무</span></div><div class="sg ot" style="--a:18;--b:23"><span>야근·밀린 일</span></div></div></div>
+<div class="r2 now"><b class="rn">지금</b><div class="lane"><div class="sg m" style="--a:6;--b:8"><span>운동·우쿨렐레</span></div><div class="sg w" style="--a:9;--b:18"><span>본업</span></div><div class="sg m" style="--a:19;--b:20.5"><span>아내와 저녁</span></div><div class="sg r" style="--a:20.5;--b:23"><span>오프더클락</span></div></div></div>
+<p class="tl2n">평일 기준 대략의 시간입니다. 야근하는 날은 아직 있습니다.</p>
 </div>
 <div class="clock">
-<div><time>아침</time><h3>출근 전, 제 시간</h3><p>운동을 하고, 2026년 12월에 시작한 우쿨렐레를 직접 만든 앱으로 연습합니다. 연습하다 불편한 곳이 보이면 그게 다음 개선 거리가 됩니다.</p></div>
+<div><time>아침</time><h3>출근 전 두 시간</h3><p>운동을 하고, 2026년 12월에 시작한 우쿨렐레를 직접 만든 앱으로 연습합니다. 연습하다 불편한 곳이 보이면 그게 다음 개선 거리가 됩니다.</p></div>
 <div><time>낮</time><h3>본업</h3><p>업무 PC에서는 AI를 쓰지 않습니다. 퇴근 후 익힌 수식과 정리 방법을 낮에 직접 씁니다. 1~2주 걸리던 보고서가 이제 2~3일이면 됩니다.</p></div>
-<div><time>저녁</time><h3>가족과, 그리고 배우는 시간</h3><p>야근하는 날은 아직 있습니다. 그래도 대부분의 저녁은 아내와 함께 보내고, 하고 싶던 일을 하고, AI를 더 공부합니다.</p></div>
+<div><time>저녁</time><h3>퇴근 후에는 오프더클락으로</h3><p>아내와 저녁을 먹고 나면 두 번째 일과가 시작됩니다. AI 직원들이 올린 결재를 보고, 다음에 만들 것을 정합니다.</p></div>
 </div>
 </div></section>
 
@@ -684,7 +733,7 @@ const st=[['검색창처럼','2025년, 검색하듯 물어보기','이런 것도
 ['내가 만든 서비스','11만 건 분석 프로그램, 경진대회 대상(2026년 9월), 앱 2개','나도 만들 수 있는 사람이구나.',84],
 ['AI 회사의 대표','2026년 12월, AI 직원 15명의 회사 설립','이제는 AI에게 일을 맡기고 결재하는 사람.',100]];
 document.querySelectorAll('.dots').forEach(d=>d.innerHTML='<i></i>'.repeat(110));
-document.getElementById('steps').innerHTML=st.map(([t,d,q,v],i)=>`<li><span class="no">${i+1}</span><h3>${t}<small>${d}</small></h3><q>“${q}”</q><div class="m" role="img" aria-label="자신감 ${v}%"><i style="width:${v}%"></i></div></li>`).join('');
+document.getElementById('steps').innerHTML=st.map(([t,d,q,v],i)=>`<li><div class="sb"><i style="height:${v}%;--w:${v}%" role="img" aria-label="자신감 ${v}점"></i></div><span class="sn">${i+1}</span><b>${t}</b></li>`).join('');
 {const st=document.querySelector('.staff i');if(st)st.innerHTML='<span class="dot"></span>'.repeat(15);}
 document.querySelector('.live i').innerHTML='<span></span>'.repeat(15);
 const svg=document.getElementById('orgchart');
@@ -742,23 +791,23 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#/"]');
 {
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
 document.documentElement.classList.add('mo');
-const sel='.cmp,.rules,.steps,.dots,.tl,#orgchart,.budget,.nums,.wins,.days';
+const sel='.cmp,.rules,.stair,.dots,.tl2,#orgchart,.budget,.nums,.wins,.days';
 const groups=[...document.querySelectorAll(sel)];
 const idx=(g,q)=>g.querySelectorAll(q).forEach((el,i)=>el.style.setProperty('--i',i));
 groups.forEach(g=>{
  if(g.matches('.cmp'))idx(g,'.row i');
  if(g.matches('.rules'))idx(g,'.bar i');
- if(g.matches('.steps'))idx(g,'.m i');
+ if(g.matches('.stair'))idx(g,'.sb i');
  if(g.matches('.dots'))idx(g,'i');
- if(g.matches('.tl'))idx(g,'.seg');
+ if(g.matches('.tl2'))idx(g,'.sg');
  if(g.matches('.budget'))idx(g,'.m i');
  if(g.matches('#orgchart')){let k=0;g.querySelectorAll('circle,path,text').forEach(el=>{el.style.setProperty('--i',el.tagName==='circle'?k++:Math.max(0,k-1))})}
- if(g.matches('.nums,.wins,.days,.rules,.steps')){g.classList.add('rise');[...g.children].forEach((c,i)=>c.style.setProperty('--i',i))}
+ if(g.matches('.nums,.wins,.days,.rules')){g.classList.add('rise');[...g.children].forEach((c,i)=>c.style.setProperty('--i',i))}
 });
 const fmt=(n,d)=>d?n.toFixed(d):Math.round(n).toLocaleString('ko-KR');
 function count(g){g.querySelectorAll(':scope>div>b').forEach(b=>{const t=b.firstChild;if(!t||t.nodeType!==3)return;const m=t.nodeValue.match(/^(\d[\d,]*)(.*)$/);if(!m)return;const end=+m[1].replace(/,/g,''),rest=m[2];if(!b.dataset.v)b.dataset.v=t.nodeValue;const t0=performance.now(),D=1100;const step=now=>{const k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3);t.nodeValue=fmt(end*e)+rest;if(k<1)requestAnimationFrame(step);else t.nodeValue=b.dataset.v};requestAnimationFrame(step)})}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target.classList.contains('in')){const g=e.target;void g.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>{g.classList.add('in');if(g.matches('.nums,.wins'))count(g)}))}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
-const reset=()=>groups.forEach(g=>{io.unobserve(g);g.classList.remove('in');if(!g.closest('[hidden]'))io.observe(g)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target.classList.contains('mo-on')){const g=e.target;void g.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>{g.classList.add('mo-on');if(g.matches('.nums,.wins'))count(g)}))}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
+const reset=()=>groups.forEach(g=>{io.unobserve(g);g.classList.remove('mo-on');if(!g.closest('[hidden]'))io.observe(g)});
 reset();addEventListener('hashchange',()=>requestAnimationFrame(reset));
 }
 }
