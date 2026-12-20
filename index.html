@@ -403,6 +403,22 @@ nav .logo .mark{flex:none;color:var(--ink)}
 .seg.m{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
 .tx{display:grid;grid-template-columns:56px repeat(3,minmax(0,1fr));gap:4px;font-size:13px;color:var(--mute);padding-left:2px}
 @media(max-width:600px){.tr,.tx{grid-template-columns:repeat(3,minmax(0,1fr))}.tn{grid-column:1/-1;font-size:15px;margin-top:6px}.tx{display:none}.seg{font-size:15px;padding:12px 10px;min-height:64px}}
+
+/* motion v9 */
+.mo .cmp .row i,.mo .rule .bar i,.mo .steps .m i{transform:scaleX(0);transform-origin:left center;transition:transform 1.2s cubic-bezier(.2,.7,.15,1) calc(var(--i,0)*140ms + 120ms)}
+.mo .in .row i,.mo .in .bar i,.mo .in .m i,.mo .steps.in .m i{transform:none}
+.mo .dots i{opacity:0;transform:scale(.3);transition:opacity .35s ease calc(var(--i,0)*9ms),transform .35s cubic-bezier(.3,1.6,.5,1) calc(var(--i,0)*9ms)}
+.mo .dots.in i{opacity:1;transform:none}
+.mo .tl .seg{opacity:0;transform:translateY(10px);transition:opacity .6s ease calc(var(--i,0)*110ms),transform .6s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*110ms)}
+.mo .tl.in .seg{opacity:1;transform:none}
+.mo .budget .m i{transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1) calc(var(--i,0)*60ms + 200ms)}
+.mo .budget.in .m i{transform:none}
+.mo .chart .n,.mo .chart .boss{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1) calc(var(--i,0)*45ms)}
+.mo .chart .e,.mo .chart text{opacity:0;transition:opacity .6s ease calc(var(--i,0)*45ms)}
+.mo .chart.in .n,.mo .chart.in .boss{transform:none}.mo .chart.in .e,.mo .chart.in text{opacity:1}
+.mo .rise>*{opacity:0;transform:translateY(18px);transition:opacity .7s ease calc(var(--i,0)*90ms),transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*90ms)}
+.mo .rise.in>*{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.mo *{transition:none!important;transform:none!important;opacity:1!important}}
 </style>
 </head>
 <body>
@@ -720,6 +736,31 @@ function route(){
 }
 addEventListener('hashchange',route);route();
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#/"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route();}});
+}
+</script>
+<script>
+{
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+document.documentElement.classList.add('mo');
+const sel='.cmp,.rules,.steps,.dots,.tl,#orgchart,.budget,.nums,.wins,.days';
+const groups=[...document.querySelectorAll(sel)];
+const idx=(g,q)=>g.querySelectorAll(q).forEach((el,i)=>el.style.setProperty('--i',i));
+groups.forEach(g=>{
+ if(g.matches('.cmp'))idx(g,'.row i');
+ if(g.matches('.rules'))idx(g,'.bar i');
+ if(g.matches('.steps'))idx(g,'.m i');
+ if(g.matches('.dots'))idx(g,'i');
+ if(g.matches('.tl'))idx(g,'.seg');
+ if(g.matches('.budget'))idx(g,'.m i');
+ if(g.matches('#orgchart')){let k=0;g.querySelectorAll('circle,path,text').forEach(el=>{el.style.setProperty('--i',el.tagName==='circle'?k++:Math.max(0,k-1))})}
+ if(g.matches('.nums,.wins,.days,.rules,.steps')){g.classList.add('rise');[...g.children].forEach((c,i)=>c.style.setProperty('--i',i))}
+});
+const fmt=(n,d)=>d?n.toFixed(d):Math.round(n).toLocaleString('ko-KR');
+function count(g){g.querySelectorAll(':scope>div>b').forEach(b=>{const t=b.firstChild;if(!t||t.nodeType!==3)return;const m=t.nodeValue.match(/^(\d[\d,]*)(.*)$/);if(!m)return;const end=+m[1].replace(/,/g,''),rest=m[2];if(!b.dataset.v)b.dataset.v=t.nodeValue;const t0=performance.now(),D=1100;const step=now=>{const k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3);t.nodeValue=fmt(end*e)+rest;if(k<1)requestAnimationFrame(step);else t.nodeValue=b.dataset.v};requestAnimationFrame(step)})}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target.classList.contains('in')){const g=e.target;void g.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>{g.classList.add('in');if(g.matches('.nums,.wins'))count(g)}))}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
+const reset=()=>groups.forEach(g=>{io.unobserve(g);g.classList.remove('in');if(!g.closest('[hidden]'))io.observe(g)});
+reset();addEventListener('hashchange',()=>requestAnimationFrame(reset));
+}
 }
 </script>
 </body>
