@@ -336,8 +336,9 @@ nav .logo i{flex:none;width:18px;height:18px}
 br.mb{display:none}
 @media(max-width:1100px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){br.mb{display:inline}.hero .staff{display:none}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles a{padding:10px 0 12px}.tiles span{display:none}.hero .lede{font-size:17px}.hero .hfig{max-height:none;flex:0 0 auto;height:180px}.hero .hfig img{object-position:center 62%}}
-h1,h2,h3,.lede,.tiles span,.phead p,.axd,q{text-wrap:balance}
-p,li,.what,figcaption,.nums span,.facts span,.docx b,.day li,.tiles span{text-wrap:balance}
+h1,h2,h3,.phead p,.axd,q{text-wrap:balance}
+.lede{text-wrap:pretty}
+p,li,.what,figcaption,.nums span,.facts span,.docx b,.day li{text-wrap:pretty}
 .day time{white-space:nowrap}
 .phead+#story,.phead+#biz{padding-top:clamp(24px,3vw,48px)}
 nav a:focus-visible,.pager a:focus-visible,.menu-b:focus-visible{outline:3px solid var(--red);outline-offset:3px}
@@ -469,10 +470,9 @@ nav .logo .mark{flex:none;color:var(--ink)}
 .wins>div{position:relative}
 .wins .ic{position:absolute;top:30px;right:24px;width:40px;height:40px;margin:0;stroke-width:1.4;color:var(--mute)}
 .wins>div>b{padding-right:52px}
-.wins .hl .ic{width:46px;height:46px;top:26px;right:20px;color:var(--red)}
+.wins .hl .ic{color:var(--red)}
 .wins .hl .ic .cup{fill:rgba(229,50,45,.1)}
 .wins .hl .ic .star{fill:var(--red);stroke:none}
-.wins .hl b{color:var(--red2)}
 .dn{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;gap:clamp(16px,4vw,64px);margin-top:56px;max-width:860px}
 .dn figure{margin:0;text-align:center}
 .dn h3{font-size:18px;margin-bottom:18px;color:var(--mute)}.dn .now h3{color:var(--ink)}
@@ -496,6 +496,25 @@ nav .logo .mark{flex:none;color:var(--ink)}
 @media(max-width:600px){.dn{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.dn-ar{display:none}.dn h3{font-size:16px;margin-bottom:10px}.dn ul{font-size:13.5px}.dn li{flex-wrap:wrap;gap:2px 8px}.dn li b{min-width:0;width:100%}.dn li i{display:none}}
 .mo .dn .ar{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s cubic-bezier(.4,0,.2,1) calc(var(--i,0)*500ms + 200ms)}
 .mo .dn.mo-on .ar{stroke-dashoffset:0}
+.ev{margin-top:56px}
+.evx{position:relative;height:24px;margin-left:72px;font-size:14px;color:var(--mute)}
+.evx i{position:absolute;left:calc((var(--a) - 18)/6*100%);top:0;height:176px;border-left:1px dashed var(--line);font-style:normal}
+.evx i span{position:absolute;top:0;left:6px;white-space:nowrap}.evx i:last-child span{left:auto;right:6px}
+.evr{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:center;margin-top:14px;position:relative}
+.evr>b{font-size:16px;color:var(--mute);font-weight:700}.evr.now>b{color:var(--ink)}
+.evl{position:relative;height:60px}
+.es{position:absolute;top:0;bottom:0;left:calc((var(--a) - 18)/6*100%);width:calc((var(--b) - var(--a))/6*100% - 4px);display:flex;align-items:center;padding:0 14px;font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden}
+.es.ot{background:repeating-linear-gradient(135deg,#c4c4bf 0 6px,#d6d6d1 6px 12px);color:#2a2a28}
+.es.cm{background:#c9c9c4;color:#2a2a28}
+.es.m{background:var(--ink);color:var(--bg)}
+.es.r{background:var(--red);color:#fff}
+@media(max-width:600px){.evx,.evr{margin-left:0}.evx{margin-left:44px;font-size:12px}.evx i span{left:3px}.evr{grid-template-columns:44px minmax(0,1fr)}.evr>b{font-size:14px}.evl{height:52px}.es{padding:0 6px;font-size:13px;white-space:normal;line-height:1.2}.evx i{height:150px}.evx i:nth-child(even) span{display:none}}
+.mo .ev .es{clip-path:inset(0 100% 0 0);transition:clip-path .8s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*350ms + 150ms)}
+.mo .ev.mo-on .es{clip-path:inset(0 0 0 0)}
+@media(max-width:860px){.item,.item:nth-child(even){grid-template-columns:minmax(0,1fr)}.item:nth-child(even) .pic{order:0}}
+.jt .yr{margin-bottom:0}.jt{row-gap:14px}
+footer .in{align-items:center}
+.capn{padding-bottom:16px}
 /* v10: 조직·협업·역량·일지·방향 */
 .orgfig{margin:0}
 .orgfig figcaption{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14.5px;color:#9c9c98}
@@ -522,15 +541,15 @@ nav .logo .mark{flex:none;color:var(--ink)}
 .traits b{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.04em;margin-bottom:10px}
 .traits p{color:var(--mute);font-size:16px;line-height:1.65}
 @media(max-width:760px){.traits{grid-template-columns:minmax(0,1fr)}}
-.caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:64px;background:var(--line);border:1px solid var(--line)}
-.caps div{background:var(--bg);padding:26px 22px 28px;display:flex;flex-direction:column}
-.caps .ic{width:28px;height:28px;margin-bottom:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px);margin-top:64px}
+.caps div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:2px 16px;padding:20px 0 22px;border-top:1px solid var(--line)}
+.caps .ic{grid-row:1/4;width:24px;height:24px;margin-top:3px;color:var(--mute);fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .caps b{font-size:19px;letter-spacing:-.02em}
-.caps p{color:var(--mute);font-size:15.5px;line-height:1.55;margin:6px 0 16px}
-.caps small{margin-top:auto;font-size:13.5px;font-weight:600;color:var(--ink);opacity:.72}
-@media(max-width:980px){.caps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.caps p{color:var(--mute);font-size:15.5px;line-height:1.55;margin:2px 0 4px}
+.caps small{font-size:13.5px;font-weight:600;color:var(--mute)}
+@media(max-width:760px){.caps{grid-template-columns:minmax(0,1fr)}}
 .capn{color:var(--mute);font-size:16px;margin:72px 0 0}
-.jkey{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:56px;font-size:14px;color:var(--mute)}
+.jkey{display:none;flex-wrap:wrap;gap:8px 18px;margin-top:56px;font-size:14px;color:var(--mute)}
 .jkey span{display:inline-flex;align-items:center;gap:7px}
 .jkey i,.journal li::before{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c)}
 .c-app{--c:light-dark(#0d0d0d,#f2f2f0)}.c-toon{--c:light-dark(#4a4a48,#c4c4c0)}.c-brand{--c:var(--red)}.c-tool{--c:light-dark(#8a8a86,#8a8a86)}.c-plan{--c:light-dark(#b9b9b5,#5e5e5b)}.c-org{--c:transparent}
@@ -541,14 +560,14 @@ nav .logo .mark{flex:none;color:var(--ink)}
 .jh em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:700;color:var(--bg);background:var(--ink);border-radius:99px;padding:3px 9px;margin-top:6px}
 .jh small{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
 .journal ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
-.journal li{position:relative;border:1px solid var(--line);border-radius:10px;padding:12px 14px 13px 14px;font-size:15.5px;line-height:1.5;color:var(--ink)}
-.journal li::before{content:"";position:absolute;top:17px;right:14px}
+.journal li{position:relative;border:1px solid var(--line);border-radius:2px;padding:12px 14px 13px 14px;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.journal li::before{display:none}
 .journal li small{display:block;font-size:12.5px;font-weight:700;color:var(--mute);margin-bottom:3px}
 .journal li b{font-weight:700}
 .jd.new li{border-color:light-dark(#cfcfcb,#3a3a38)}
 @media(max-width:700px){.jd{grid-template-columns:minmax(0,1fr);gap:14px}.jh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}.jh em,.jh small{margin-top:0}}
 .vstate{margin-top:56px;padding:30px 0 34px;border-top:1px solid #2c2c2a;border-bottom:1px solid #2c2c2a}
-.vstate small{display:block;font-size:14px;font-weight:700;color:var(--red)}
+.vstate small{display:block;font-size:14px;font-weight:700;color:#9c9c98}
 .vstate p{margin:10px 0 0;font-size:clamp(24px,3vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1.35;color:#f2f2f0}
 .end .vh{margin-top:64px;font-size:15px;font-weight:700;color:#9c9c98}
 .end .vh+.vis{margin-top:18px}
@@ -586,7 +605,7 @@ nav .logo .mark{flex:none;color:var(--ink)}
 </div></div>
 <div class="band tband"><div class="in">
 <div class="tiles" role="navigation" aria-label="둘러보기">
-<a href="#/story"><small>01</small><b>나의 이야기</b><span>엑셀 함수 하나에 쩔쩔매던 직장인</span></a>
+<a href="#/story"><small>01</small><b>나의 이야기</b><span>엑셀 함수에 쩔쩔매던 직장인</span></a>
 <a href="#/change"><small>02</small><b>달라진 일</b><span>1~2주 걸리던 보고서가 2~3일로</span></a>
 <a href="#/company"><small>03</small><b>AI 회사</b><span>사람 한 명, AI 직원 열다섯 명</span></a>
 <a href="#/work"><small>04</small><b>만든 것들</b><span>분야를 가리지 않는 일들</span></a>
@@ -660,10 +679,10 @@ nav .logo .mark{flex:none;color:var(--ink)}
 <section class="band daysec" id="day"><div class="in">
 <p class="k">요즘 하루</p>
 <h2>야근으로 채우던 저녁이<br>다른 일과로 바뀌었습니다</h2>
-<div class="dn" role="img" aria-label="저녁 6시부터 자정까지를 시계로 비교. 예전에는 6시부터 11시까지 야근과 밀린 일. 지금은 6시부터 7시까지 퇴근길, 7시부터 8시 반까지 아내와 저녁, 8시 반부터 11시까지 오프더클락.">
-<figure><h3>예전의 저녁</h3><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="fc" cx="120" cy="120" r="108"/><circle class="tr" cx="120" cy="120" r="84"/><path class="tk big" d="M120.0 16.0 L120.0 24.0"/><path class="tk" d="M172.0 29.9 L170.0 33.4"/><path class="tk" d="M210.1 68.0 L206.6 70.0"/><path class="tk big" d="M224.0 120.0 L216.0 120.0"/><path class="tk" d="M210.1 172.0 L206.6 170.0"/><path class="tk" d="M172.0 210.1 L170.0 206.6"/><path class="tk big" d="M120.0 224.0 L120.0 216.0"/><path class="tk" d="M68.0 210.1 L70.0 206.6"/><path class="tk" d="M29.9 172.0 L33.4 170.0"/><path class="tk big" d="M16.0 120.0 L24.0 120.0"/><path class="tk" d="M29.9 68.0 L33.4 70.0"/><path class="tk" d="M68.0 29.9 L70.0 33.4"/><text x="120.0" y="67.0">12</text><text x="178.0" y="125.0">3</text><text x="120.0" y="183.0">6</text><text x="62.0" y="125.0">9</text><path class="ar ot" pathLength="1" d="M120.0 204.0 A84 84 0 0 1 78.0 47.3"/><path class="hd" d="M120 120 V94"/><path class="hd" d="M120 120 V158"/><circle class="ct" cx="120" cy="120" r="5"/></svg><ul><li class="ot"><i></i><b>6시 – 11시</b>야근·밀린 일</li></ul></figure>
-<div class="dn-ar" aria-hidden="true">→</div>
-<figure class="now"><h3>지금의 저녁</h3><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="fc" cx="120" cy="120" r="108"/><circle class="tr" cx="120" cy="120" r="84"/><path class="tk big" d="M120.0 16.0 L120.0 24.0"/><path class="tk" d="M172.0 29.9 L170.0 33.4"/><path class="tk" d="M210.1 68.0 L206.6 70.0"/><path class="tk big" d="M224.0 120.0 L216.0 120.0"/><path class="tk" d="M210.1 172.0 L206.6 170.0"/><path class="tk" d="M172.0 210.1 L170.0 206.6"/><path class="tk big" d="M120.0 224.0 L120.0 216.0"/><path class="tk" d="M68.0 210.1 L70.0 206.6"/><path class="tk" d="M29.9 172.0 L33.4 170.0"/><path class="tk big" d="M16.0 120.0 L24.0 120.0"/><path class="tk" d="M29.9 68.0 L33.4 70.0"/><path class="tk" d="M68.0 29.9 L70.0 33.4"/><text x="120.0" y="67.0">12</text><text x="178.0" y="125.0">3</text><text x="120.0" y="183.0">6</text><text x="62.0" y="125.0">9</text><path class="ar cm" pathLength="1" d="M120.0 204.0 A84 84 0 0 1 78.0 192.7"/><path class="ar m" pathLength="1" d="M78.0 192.7 A84 84 0 0 1 38.9 141.7"/><path class="ar r" pathLength="1" d="M38.9 141.7 A84 84 0 0 1 78.0 47.3"/><path class="hd" d="M120 120 V94"/><path class="hd" d="M120 120 V158"/><circle class="ct" cx="120" cy="120" r="5"/></svg><ul><li class="cm"><i></i><b>6시 – 7시</b>퇴근길</li><li class="m"><i></i><b>7시 – 8시 반</b>아내와 저녁</li><li class="r"><i></i><b>8시 반 – 11시</b>오프더클락</li></ul></figure>
+<div class="ev" role="img" aria-label="퇴근 후 저녁 6시부터 자정까지 비교. 예전에는 6시부터 11시까지 야근과 밀린 일. 지금은 6시부터 7시까지 퇴근길, 7시부터 8시 반까지 아내와 저녁, 8시 반부터 11시까지 오프더클락.">
+<div class="evx"><i style="--a:18"><span>18시</span></i><i style="--a:19"><span>19시</span></i><i style="--a:20"><span>20시</span></i><i style="--a:21"><span>21시</span></i><i style="--a:22"><span>22시</span></i><i style="--a:23"><span>23시</span></i><i style="--a:24"><span>24시</span></i></div>
+<div class="evr"><b>예전</b><div class="evl"><div class="es ot" style="--a:18;--b:23"><span>야근·밀린 일</span></div></div></div>
+<div class="evr now"><b>지금</b><div class="evl"><div class="es cm" style="--a:18;--b:19"><span>퇴근길</span></div><div class="es m" style="--a:19;--b:20.5"><span>아내와 저녁</span></div><div class="es r" style="--a:20.5;--b:23"><span>오프더클락</span></div></div></div>
 </div>
 <p class="tl2n dnn">평일 기준 대략의 시간입니다. 야근하는 날은 아직 있습니다.</p>
 <div class="clock">
@@ -674,7 +693,7 @@ nav .logo .mark{flex:none;color:var(--ink)}
 </div></section>
 
 <section class="band turn" id="turn"><div class="in">
-<h2>그리고 퇴근 후에는<br>회사를 차렸습니다.</h2>
+<h2>퇴근 후에는<br>회사를 차렸습니다.</h2>
 <p class="lede">그 시간에 AI를 도구로 쓰는 데서 멈추지 않고, 직원처럼 일하게 하고 싶었습니다. 정관을 쓰고 부서를 나누고 결재 규칙을 만들었습니다. 2026년 12월 17일, <b>사람 한 명과 AI 직원 열다섯 명</b>의 회사가 생겼습니다. 아직은 작게 시작한 회사입니다.</p>
 </div></section>
 
@@ -759,7 +778,7 @@ nav .logo .mark{flex:none;color:var(--ink)}
 </div></section>
 
 <section class="band num" id="result"><div class="in">
-<div class="k">회사 일지</div>
+<div class="k">하루 단위 기록</div>
 <h2>하루에도<br>여러 분야가 함께 움직입니다</h2>
 <p class="lede">회사를 세운 날부터 하루 단위로 적습니다. 한 줄이 하루, 칸 하나가 그날 끝낸 일입니다. 새 일이 끝날 때마다 맨 위에 더합니다.</p>
 <p class="asof"><span>마지막 업데이트</span><b>2026년 12월 20일</b></p>
@@ -837,7 +856,7 @@ document.getElementById('jkey').innerHTML=Object.entries(CAT).map(([k,v])=>`<spa
 document.getElementById('journal').innerHTML=J.map(([d,l,r])=>`<div class="jd${r?' new':''}"><div class="jh"><time>${d}</time>${r?'<em>최신</em>':''}<small>${/–/.test(d)?'설립 전, 개인 프로젝트':`${l.length}건 · ${new Set(l.map(x=>x[0])).size}개 분야`}</small></div><ul>${l.map(([c,t])=>`<li class="c-${c}"><small>${CAT[c]}</small>${t}</li>`).join('')}</ul></div>`).join('');
 
 const flows=[
-['이 홈페이지',[['비서실장','대표 인터뷰','이야기를 묻고 글의 뼈대를 세움'],['디자인실','시안·로고','방향이 다른 시안을 비교하고 로고를 그림'],['개발팀','페이지 제작','화면과 움직임을 만들어 올림'],['품질감사실','독립 검토','디자인과 내용을 따로 검토해 고칠 점을 냄'],['대표','공개 결정','회사 이름과 공개 범위를 정하고 엶']]],
+['이 홈페이지',[['비서실장','대표 인터뷰','이야기를 묻고 글의 뼈대를 세움'],['디자인실','시안·로고','방향이 다른 시안을 비교하고 로고를 그림'],['개발팀','페이지 제작','화면과 움직임을 만들어 올림'],['품질감사실','독립 검토','디자인과 내용을 따로 검토해 고칠 점을 냄'],['대표','공개 결정','회사 이름과 공개 범위 확정']]],
 ['인스타툰 「다정맨션」',[['신사업기획팀','개편안','이전 작품을 접고 새 세계관 세 가지를 제안'],['리서치팀','겹침 확인','비슷한 동물 커플 작품이 있는지 조사'],['연재그림팀','그림 시험','그림체를 정하고 같은 캐릭터가 유지되는지 시험'],['마케팅실','보완','표지와 표정을 피드에서 잘 보이게 다듬음'],['대표','세계관 확정','여러 부부가 사는 맨션으로 결정']]]];
 document.getElementById('flows').innerHTML=flows.map(([t,st])=>`<div class="flow"><h3>${esc(t)}</h3><ol>${st.map(([w,a,b],i)=>`<li${w==='대표'?' class="r"':''}><small>${String(i+1).padStart(2,'0')} · ${esc(w)}</small><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol></div>`).join('');
 
@@ -885,7 +904,7 @@ groups.forEach(([x,n],gi)=>{h+=`<path class="e" d="M${cx} 166 L${x} ${gi===1?292
 groups.forEach(([x,n,label],gi)=>{const cy=370,r=n>4?58:48;pos[gi]=[];
  h+=`<circle class="ring" cx="${x}" cy="${cy}" r="${r+22}"/>`;
  for(let i=0;i<n;i++){const a=-Math.PI/2+i*2*Math.PI/n;const px=x+r*Math.cos(a),py=cy+r*Math.sin(a);pos[gi].push([px,py]);}
- h+=`<text x="${x}" y="${cy+r+58}" text-anchor="middle">${label} ${n}</text>`;});
+ h+=`<text x="${x}" y="486" text-anchor="middle">${label} ${n}</text>`;});
 h+=`<circle class="boss" cx="${cx}" cy="40" r="20"/><text class="bt" x="${cx+34}" y="47">대표</text>`;
 h+=`<circle class="n" cx="${cx}" cy="152" r="14"/><text class="bt" x="${cx+28}" y="159">비서실장</text>`;
 const P=[[cx,152],pos[1][0],pos[1][4],pos[0][1],[cx,152],[cx,40]];
@@ -901,7 +920,7 @@ const PAGES=[
 ['change','달라진 일','AI를 쓰기 전과 후',['proof','day']],
 ['company','AI 회사','사람 한 명과 AI 직원 열다섯 명이 일하는 방식',['turn','org','team','how','log']],
 ['work','만든 것들','앱부터 인스타툰, 회사 규칙까지',['biz']],
-['record','회사 일지','회사를 세운 날부터 하루 단위로 적습니다',['result']],
+['record','회사 일지','하루 단위로 쌓아 가는 회사의 속도',['result']],
 ['next','앞으로','같은 걱정을 하는 분께, 그리고 회사의 방향',['you','vision']]];
 const hero=document.getElementById('top');hero.dataset.page='home';
 const foot=document.querySelector('footer');
@@ -914,7 +933,7 @@ PAGES.forEach(([id,name,sub,secs],i)=>{
  const last=document.getElementById(secs[secs.length-1]);
  const nx=PAGES[i+1];
  const pg=document.createElement('div');pg.className='band pager';pg.dataset.page=id;
- pg.innerHTML=`<div class="in">${nx?`<a class="nx" href="#/${nx[0]}"><small>다음</small><b>${nx[1]} →</b></a>`:`<a class="nx" href="#/"><small>처음으로</small><b>첫 화면 →</b></a>`}<a class="hm" href="#/">첫 화면으로</a></div>`;
+ pg.innerHTML=`<div class="in">${nx?`<a class="nx" href="#/${nx[0]}"><small>다음</small><b>${nx[1]} →</b></a>`:`<a class="nx" href="#/"><small>처음으로</small><b>첫 화면 →</b></a>`}${nx?'<a class="hm" href="#/">첫 화면으로</a>':''}</div>`;
  last.after(pg);
 });
 const legacy={top:'',split:'story',story:'story',proof:'change',day:'change/day',turn:'company',org:'company/org',team:'company/team',how:'company/how',log:'company/log',biz:'work',result:'record',you:'next',vision:'next/vision',contact:'next/contact'};
@@ -940,7 +959,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#/"]');
 {
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
 document.documentElement.classList.add('mo');
-const sel='.cmp,.rules,.stair,.dots,.tl2,.dn,#orgchart,.budget,.nums,.wins,.days,.flow,.journal,.caps,.traits,.vis,.vrules';
+const sel='.cmp,.rules,.stair,.dots,.tl2,.ev,#orgchart,.budget,.nums,.wins,.days,.flow,.journal,.caps,.traits,.vis,.vrules';
 const groups=[...document.querySelectorAll(sel)];
 const idx=(g,q)=>g.querySelectorAll(q).forEach((el,i)=>el.style.setProperty('--i',i));
 groups.forEach(g=>{
@@ -949,7 +968,7 @@ groups.forEach(g=>{
  if(g.matches('.stair'))idx(g,'.sb i');
  if(g.matches('.dots'))idx(g,'i');
  if(g.matches('.tl2'))idx(g,'.sg');
- if(g.matches('.dn'))idx(g,'.ar');
+ if(g.matches('.ev'))idx(g,'.es');
  if(g.matches('.budget'))idx(g,'.m i');
  if(g.matches('#orgchart')){let k=0;g.querySelectorAll('circle,path,text').forEach(el=>{el.style.setProperty('--i',el.tagName==='circle'?k++:Math.max(0,k-1))})}
  if(g.matches('.flow'))idx(g,'li');
