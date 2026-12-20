@@ -466,6 +466,107 @@ nav .logo .mark{flex:none;color:var(--ink)}
 .mo .chart.mo-on .n,.mo .chart.mo-on .boss{transform:none}.mo .chart.mo-on .e,.mo .chart.mo-on text{opacity:1}
 .mo .rise>*{opacity:0;transform:translateY(18px);transition:opacity .7s ease calc(var(--i,0)*90ms),transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*90ms)}
 .mo .rise.mo-on>*{opacity:1;transform:none}
+.wins>div{position:relative}
+.wins .ic{position:absolute;top:30px;right:24px;width:40px;height:40px;margin:0;stroke-width:1.4;color:var(--mute)}
+.wins>div>b{padding-right:52px}
+.wins .hl .ic{width:46px;height:46px;top:26px;right:20px;color:var(--red)}
+.wins .hl .ic .cup{fill:rgba(229,50,45,.1)}
+.wins .hl .ic .star{fill:var(--red);stroke:none}
+.wins .hl b{color:var(--red2)}
+.dn{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;gap:clamp(16px,4vw,64px);margin-top:56px;max-width:860px}
+.dn figure{margin:0;text-align:center}
+.dn h3{font-size:18px;margin-bottom:18px;color:var(--mute)}.dn .now h3{color:var(--ink)}
+.dn svg{width:100%;max-width:280px;height:auto;display:block;margin:0 auto}
+.dn .fc{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+.dn .tr{fill:none;stroke:var(--soft);stroke-width:22}
+.dn .tk{stroke:var(--line);stroke-width:1.5}.dn .tk.big{stroke:var(--mute);stroke-width:2}
+.dn text{font-size:15px;font-weight:600;fill:var(--mute);text-anchor:middle;font-family:inherit}
+.dn .ar{fill:none;stroke-width:22;stroke-linecap:butt}
+.dn .ar.ot{stroke:#b9b9b5;stroke-dasharray:none}
+.dn .ar.cm{stroke:#dcdcd8}.dn li.cm i{background:#dcdcd8}.dn .ar.m{stroke:var(--ink)}.dn .ar.r{stroke:var(--red)}
+.dn .hd{stroke:var(--ink);stroke-width:3;stroke-linecap:round}
+.dn .ct{fill:var(--red)}
+.dn ul{list-style:none;margin:20px auto 0;padding:0;display:inline-grid;gap:8px;text-align:left;font-size:15.5px;color:var(--mute)}
+.dn li{display:flex;align-items:center;gap:10px}
+.dn li b{color:var(--ink);font-weight:700;min-width:6.6em}
+.dn li i{width:12px;height:12px;border-radius:3px;flex:none}
+.dn li.ot i{background:#b9b9b5}.dn li.m i{background:var(--ink)}.dn li.r i{background:var(--red)}
+.dn-ar{font-size:28px;color:var(--mute);align-self:center;margin-top:-40px}
+.dnn{margin:22px 0 0!important}
+@media(max-width:600px){.dn{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.dn-ar{display:none}.dn h3{font-size:16px;margin-bottom:10px}.dn ul{font-size:13.5px}.dn li{flex-wrap:wrap;gap:2px 8px}.dn li b{min-width:0;width:100%}.dn li i{display:none}}
+.mo .dn .ar{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s cubic-bezier(.4,0,.2,1) calc(var(--i,0)*500ms + 200ms)}
+.mo .dn.mo-on .ar{stroke-dashoffset:0}
+/* v10: 조직·협업·역량·일지·방향 */
+.orgfig{margin:0}
+.orgfig figcaption{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14.5px;color:#9c9c98}
+.orgfig figcaption i{display:inline-block;width:26px;height:0;border-top:2.5px solid var(--red)}
+.chart .ring{fill:none;stroke:#2c2c2a;stroke-width:1.2;stroke-dasharray:3 5}
+.chart .p{fill:none;stroke:var(--red);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.chart .hit{fill:var(--red)}
+.chain .who small{display:block;font-size:13px;font-weight:600;color:#7d7d79;letter-spacing:0;margin-top:4px}
+.chain .what p{margin:0;line-height:1.7}
+.chain .what b{color:#fff;font-weight:700}
+.flows{display:grid;gap:56px;margin-top:64px}
+.flow h3{font-size:20px;margin-bottom:18px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.flow li{position:relative;padding:18px 22px 4px 0}
+.flow li+li{padding-left:22px;border-left:1px solid var(--line)}
+.flow li+li::before{content:"";position:absolute;left:-6px;top:-7px;width:11px;height:11px;border-radius:50%;background:var(--ink)}
+.flow li small{display:block;font-size:13.5px;font-weight:700;color:var(--mute)}
+.flow li b{display:block;font-size:19px;letter-spacing:-.02em;margin:6px 0 6px}
+.flow li span{display:block;font-size:15px;color:var(--mute);line-height:1.55}
+.flow li.r small,.flow li.r b{color:var(--red2)}
+.flow li.r::before{background:var(--red)!important}
+@media(max-width:860px){.flow ol{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--ink)}.flow li,.flow li+li{padding:0 0 22px 22px;border-left:0}.flow li::before,.flow li+li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ink)}}
+.traits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:56px;border-top:2px solid var(--ink);padding-top:24px}
+.traits b{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.04em;margin-bottom:10px}
+.traits p{color:var(--mute);font-size:16px;line-height:1.65}
+@media(max-width:760px){.traits{grid-template-columns:minmax(0,1fr)}}
+.caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:64px;background:var(--line);border:1px solid var(--line)}
+.caps div{background:var(--bg);padding:26px 22px 28px;display:flex;flex-direction:column}
+.caps .ic{width:28px;height:28px;margin-bottom:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.caps b{font-size:19px;letter-spacing:-.02em}
+.caps p{color:var(--mute);font-size:15.5px;line-height:1.55;margin:6px 0 16px}
+.caps small{margin-top:auto;font-size:13.5px;font-weight:600;color:var(--ink);opacity:.72}
+@media(max-width:980px){.caps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.capn{color:var(--mute);font-size:16px;margin:72px 0 0}
+.jkey{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:56px;font-size:14px;color:var(--mute)}
+.jkey span{display:inline-flex;align-items:center;gap:7px}
+.jkey i,.journal li::before{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c)}
+.c-app{--c:light-dark(#0d0d0d,#f2f2f0)}.c-toon{--c:light-dark(#4a4a48,#c4c4c0)}.c-brand{--c:var(--red)}.c-tool{--c:light-dark(#8a8a86,#8a8a86)}.c-plan{--c:light-dark(#b9b9b5,#5e5e5b)}.c-org{--c:transparent}
+.jkey .c-org i,.journal li.c-org::before{box-shadow:inset 0 0 0 1.5px var(--mute)}
+.journal{margin-top:22px;border-top:2px solid var(--ink)}
+.jd{display:grid;grid-template-columns:11em minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.jh time{display:block;font-weight:800;font-size:21px;letter-spacing:-.03em}
+.jh em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:700;color:var(--bg);background:var(--ink);border-radius:99px;padding:3px 9px;margin-top:6px}
+.jh small{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
+.journal ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.journal li{position:relative;border:1px solid var(--line);border-radius:10px;padding:12px 14px 13px 14px;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.journal li::before{content:"";position:absolute;top:17px;right:14px}
+.journal li small{display:block;font-size:12.5px;font-weight:700;color:var(--mute);margin-bottom:3px}
+.journal li b{font-weight:700}
+.jd.new li{border-color:light-dark(#cfcfcb,#3a3a38)}
+@media(max-width:700px){.jd{grid-template-columns:minmax(0,1fr);gap:14px}.jh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}.jh em,.jh small{margin-top:0}}
+.vstate{margin-top:56px;padding:30px 0 34px;border-top:1px solid #2c2c2a;border-bottom:1px solid #2c2c2a}
+.vstate small{display:block;font-size:14px;font-weight:700;color:var(--red)}
+.vstate p{margin:10px 0 0;font-size:clamp(24px,3vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1.35;color:#f2f2f0}
+.end .vh{margin-top:64px;font-size:15px;font-weight:700;color:#9c9c98}
+.end .vh+.vis{margin-top:18px}
+.end .vh+.vis div:last-child h3::before{display:none}
+.vrules{list-style:none;margin:18px 0 0;padding:0;counter-reset:r;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.vrules li{counter-increment:r;padding:20px 0 22px 44px;border-top:1px solid #2c2c2a;position:relative}
+.vrules li::before{content:counter(r,decimal-leading-zero);position:absolute;left:0;top:22px;font-size:14px;font-weight:700;color:#7d7d79;font-variant-numeric:tabular-nums}
+.vrules b{display:block;font-size:19px;color:#f2f2f0;letter-spacing:-.02em}
+.vrules span{display:block;margin-top:6px;color:#b5b5b1;font-size:15.5px;line-height:1.6}
+@media(max-width:760px){.vrules{grid-template-columns:minmax(0,1fr)}}
+.mo .chart .p{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s cubic-bezier(.5,0,.3,1) 1s}
+.mo .chart.mo-on .p{stroke-dashoffset:0}
+.mo .chart .hit{opacity:0;transition:opacity .3s ease 1.6s}.mo .chart.mo-on .hit{opacity:1}
+.mo .chart .ring{opacity:0;transition:opacity .8s ease .3s}.mo .chart.mo-on .ring{opacity:1}
+.mo .flow li{opacity:0;transform:translateX(-14px);transition:opacity .55s ease calc(var(--i,0)*220ms + 100ms),transform .55s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*220ms + 100ms)}
+.mo .flow.mo-on li{opacity:1;transform:none}
+.mo .journal li{opacity:0;transform:scale(.94);transition:opacity .4s ease calc(var(--i,0)*45ms),transform .45s cubic-bezier(.3,1.4,.5,1) calc(var(--i,0)*45ms)}
+.mo .journal.mo-on li{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.mo *{transition:none!important;transform:none!important;opacity:1!important}}
 </style>
 </head>
@@ -473,7 +574,7 @@ nav .logo .mark{flex:none;color:var(--ink)}
 
 <nav><div class="in">
 <a class="logo" href="#/" aria-label="오프더클락 첫 화면으로"><svg class="mark" viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><circle cx="50" cy="50" r="41" fill="none" stroke="currentColor" stroke-width="9"/><line x1="50" y1="50" x2="50" y2="17" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><line x1="50" y1="50" x2="50" y2="70" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="50" r="7" fill="var(--red)"/></svg><span>오프더클락</span></a>
-<button class="menu-b" type="button" aria-expanded="false" aria-controls="links">메뉴</button><div class="links" id="links"><a class="l" href="#/story">나의 이야기</a><a class="l" href="#/change">달라진 일</a><a class="l" href="#/company">AI 회사</a><a class="l" href="#/work">만든 것들</a><a class="l" href="#/record">기록</a><a class="l" href="#/next">앞으로</a><a class="l cta-n" href="#/next/contact">연락하기</a></div>
+<button class="menu-b" type="button" aria-expanded="false" aria-controls="links">메뉴</button><div class="links" id="links"><a class="l" href="#/story">나의 이야기</a><a class="l" href="#/change">달라진 일</a><a class="l" href="#/company">AI 회사</a><a class="l" href="#/work">만든 것들</a><a class="l" href="#/record">회사 일지</a><a class="l" href="#/next">앞으로</a><a class="l cta-n" href="#/next/contact">연락하기</a></div>
 </div></nav>
 
 <header class="hero" id="top">
@@ -488,9 +589,9 @@ nav .logo .mark{flex:none;color:var(--ink)}
 <a href="#/story"><small>01</small><b>나의 이야기</b><span>엑셀 함수 하나에 쩔쩔매던 직장인</span></a>
 <a href="#/change"><small>02</small><b>달라진 일</b><span>1~2주 걸리던 보고서가 2~3일로</span></a>
 <a href="#/company"><small>03</small><b>AI 회사</b><span>사람 한 명, AI 직원 열다섯 명</span></a>
-<a href="#/work"><small>04</small><b>만든 것들</b><span>앱과 인스타툰</span></a>
-<a href="#/record"><small>05</small><b>기록</b><span>설립 이후 계속 더하는 결정과 결과</span></a>
-<a href="#/next"><small>06</small><b>앞으로</b><span>하고 싶던 일에 도전하는 곳</span></a>
+<a href="#/work"><small>04</small><b>만든 것들</b><span>분야를 가리지 않는 일들</span></a>
+<a href="#/record"><small>05</small><b>회사 일지</b><span>하루 단위로 적는 회사의 속도</span></a>
+<a href="#/next"><small>06</small><b>앞으로</b><span>회사의 비전과 목표</span></a>
 </div>
 </div></div>
 </header>
@@ -542,7 +643,7 @@ nav .logo .mark{flex:none;color:var(--ink)}
 <div class="ax"><h3 class="axh">일의 능률</h3><p class="axd">같은 일을 더 빠르고 정확하게</p>
 <div class="wins">
 <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 15.5h5M10 19h3"/><path d="M4 6v15h0"/></svg><b>11만 건</b><div class="dots" role="img" aria-label="작은 칸 110개. 한 칸이 지출 서류 1,000건"></div><small class="dl">한 칸 = 1,000건</small><h3>지출 서류 점검 도구</h3><p>한 해 11만 건의 지출 서류를 예산 집행 지침에 맞춰 걸러 내는 도구를 만들었습니다. 업무 자료는 AI에 넣지 않고, 만드는 방법만 AI에게 배웠습니다.</p></div>
-<div class="hl"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5v1.5A3 3 0 0 0 8 10.5M16 6h3v1.5a3 3 0 0 1-3 3"/><path d="M12 13v4M8.5 20h7M10 17h4v3h-4z"/></svg><b>대상</b><h3>사내 AI 경진대회&nbsp;· 2026년 9월</h3><p>공공 데이터 API로, 필요한 공공 서비스를 찾아 주는 앱을 만들었습니다. 시범 운영을 거쳐 내년에 정식 서비스로 이어질 예정입니다.</p></div>
+<div class="hl"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path class="cup" d="M7 3.5h10v5a5 5 0 0 1-10 0z"/><path d="M7 5.5H4.5v1.2a3.6 3.6 0 0 0 3.3 3.6M17 5.5h2.5v1.2a3.6 3.6 0 0 1-3.3 3.6"/><path d="M12 13.5v3"/><path d="M8.8 16.5h6.4l.9 4H7.9z"/><path class="star" d="M12 5.6l.75 1.5 1.65.25-1.2 1.15.3 1.65L12 9.4l-1.5.75.3-1.65-1.2-1.15 1.65-.25z"/></svg><b>대상</b><h3>사내 AI 경진대회&nbsp;· 2026년 9월</h3><p>공공 데이터 API로, 필요한 공공 서비스를 찾아 주는 앱을 만들었습니다. 시범 운영을 거쳐 내년에 정식 서비스로 이어질 예정입니다.</p></div>
 <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/><path d="M9.5 12l1.8 1.8L15 10"/></svg><b>자동화</b><h3>손으로 하던 반복 작업</h3><p>매일 손으로 옮기고 맞추던 정리 작업을, AI에게 배운 수식과 자동화로 바꿨습니다.</p></div>
 <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19l1-4L16 5l3 3L9 18z"/><path d="M14 7l3 3"/><path d="M5 21h14"/></svg><b>초안</b><h3>짜임새가 잡힌 첫 초안</h3><p>보고서의 구성과 문장을 AI에게 배운 뒤로, 첫 초안부터 논리와 흐름이 잡혀 나옵니다.</p></div>
 </div></div>
@@ -550,8 +651,8 @@ nav .logo .mark{flex:none;color:var(--ink)}
 <div class="wins">
 <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg><b>앱 2개</b><h3>퇴근 후에 만든 앱</h3><p>우쿨렐레 연습 앱과 식물 노트. 코드를 배운 적은 없지만, 무엇을 만들지 정하고 설명하는 것으로 완성했습니다.</p></div>
 <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg><b>가족</b><h3>함께 쓰는 가계부</h3><p>가족이 같이 쓰는 가계부를 반자동으로 정리합니다. 한 달 씀씀이가 한눈에 보이고, 정리하는 시간은 크게 줄었습니다.</p></div>
-<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v4M5 16v-3h14v3M12 11v5"/></svg><b>회사 1개</b><h3>AI 직원 열다섯 명의 회사</h3><p>정관과 결재 규칙으로 움직이는 회사를 세웠습니다. 앱과 인스타툰도 이 회사에서 만듭니다.</p></div>
-<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="10" r="3.2"/><path d="M9 3.5v1.5M9 15v1.5M2.5 10H4M14 10h1.5M4.4 5.4l1 1M12.6 13.6l1 1M4.4 14.6l1-1M12.6 6.4l1-1"/><path d="M20 15.5a4.5 4.5 0 1 1-4.5-5.5 3.5 3.5 0 0 0 4.5 5.5z"/></svg><b>아침·저녁</b><h3>야근이 하던 자리에 다른 일과</h3><p>출근 전에는 운동과 우쿨렐레, 퇴근 후에는 아내와의 저녁과 회사 일. 야근과 밀린 일로 채우던 시간에 하고 싶던 일이 들어왔습니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v4M5 16v-3h14v3M12 11v5"/></svg><b>회사 1개</b><h3>AI 직원 열다섯 명의 회사</h3><p>정관과 결재 규칙으로 움직이는 회사를 세웠습니다. 지금은 앱과 인스타툰도 이 회사에서 이어 갑니다.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="10" r="3.2"/><path d="M9 3.5v1.5M9 15v1.5M2.5 10H4M14 10h1.5M4.4 5.4l1 1M12.6 13.6l1 1M4.4 14.6l1-1M12.6 6.4l1-1"/><path d="M20 15.5a4.5 4.5 0 1 1-4.5-5.5 3.5 3.5 0 0 0 4.5 5.5z"/></svg><b>아침·저녁</b><h3>비어 있던 시간에 하고 싶던 일</h3><p>출근 전에는 운동과 우쿨렐레, 퇴근 후에는 아내와의 저녁과 회사 일. 야근과 밀린 일로 채우던 시간에 하고 싶던 일이 들어왔습니다.</p></div>
 </div></div>
 </div>
 </div></section>
@@ -559,42 +660,50 @@ nav .logo .mark{flex:none;color:var(--ink)}
 <section class="band daysec" id="day"><div class="in">
 <p class="k">요즘 하루</p>
 <h2>야근으로 채우던 저녁이<br>다른 일과로 바뀌었습니다</h2>
-<div class="tl2" role="img" aria-label="오전 6시부터 밤 12시까지의 하루 비교. 예전에는 7시부터 9시 출근 준비, 9시부터 18시 업무, 18시부터 23시 야근과 밀린 일. 지금은 6시부터 8시 운동과 우쿨렐레, 9시부터 18시 본업, 19시부터 20시 반 아내와 저녁, 20시 반부터 23시 오프더클락.">
-<div class="ax2"><i style="--a:6"><span>6시</span></i><i style="--a:9"><span>9시</span></i><i style="--a:12"><span>12시</span></i><i style="--a:15"><span>15시</span></i><i style="--a:18"><span>18시</span></i><i style="--a:21"><span>21시</span></i><i style="--a:24"><span>24시</span></i></div>
-<div class="r2"><b class="rn">예전</b><div class="lane"><div class="sg o" style="--a:7;--b:9"><span>출근 준비</span></div><div class="sg g" style="--a:9;--b:18"><span>업무</span></div><div class="sg ot" style="--a:18;--b:23"><span>야근·밀린 일</span></div></div></div>
-<div class="r2 now"><b class="rn">지금</b><div class="lane"><div class="sg m" style="--a:6;--b:8"><span>운동·우쿨렐레</span></div><div class="sg w" style="--a:9;--b:18"><span>본업</span></div><div class="sg m" style="--a:19;--b:20.5"><span>아내와 저녁</span></div><div class="sg r" style="--a:20.5;--b:23"><span>오프더클락</span></div></div></div>
-<p class="tl2n">평일 기준 대략의 시간입니다. 야근하는 날은 아직 있습니다.</p>
+<div class="dn" role="img" aria-label="저녁 6시부터 자정까지를 시계로 비교. 예전에는 6시부터 11시까지 야근과 밀린 일. 지금은 6시부터 7시까지 퇴근길, 7시부터 8시 반까지 아내와 저녁, 8시 반부터 11시까지 오프더클락.">
+<figure><h3>예전의 저녁</h3><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="fc" cx="120" cy="120" r="108"/><circle class="tr" cx="120" cy="120" r="84"/><path class="tk big" d="M120.0 16.0 L120.0 24.0"/><path class="tk" d="M172.0 29.9 L170.0 33.4"/><path class="tk" d="M210.1 68.0 L206.6 70.0"/><path class="tk big" d="M224.0 120.0 L216.0 120.0"/><path class="tk" d="M210.1 172.0 L206.6 170.0"/><path class="tk" d="M172.0 210.1 L170.0 206.6"/><path class="tk big" d="M120.0 224.0 L120.0 216.0"/><path class="tk" d="M68.0 210.1 L70.0 206.6"/><path class="tk" d="M29.9 172.0 L33.4 170.0"/><path class="tk big" d="M16.0 120.0 L24.0 120.0"/><path class="tk" d="M29.9 68.0 L33.4 70.0"/><path class="tk" d="M68.0 29.9 L70.0 33.4"/><text x="120.0" y="67.0">12</text><text x="178.0" y="125.0">3</text><text x="120.0" y="183.0">6</text><text x="62.0" y="125.0">9</text><path class="ar ot" pathLength="1" d="M120.0 204.0 A84 84 0 0 1 78.0 47.3"/><path class="hd" d="M120 120 V94"/><path class="hd" d="M120 120 V158"/><circle class="ct" cx="120" cy="120" r="5"/></svg><ul><li class="ot"><i></i><b>6시 – 11시</b>야근·밀린 일</li></ul></figure>
+<div class="dn-ar" aria-hidden="true">→</div>
+<figure class="now"><h3>지금의 저녁</h3><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="fc" cx="120" cy="120" r="108"/><circle class="tr" cx="120" cy="120" r="84"/><path class="tk big" d="M120.0 16.0 L120.0 24.0"/><path class="tk" d="M172.0 29.9 L170.0 33.4"/><path class="tk" d="M210.1 68.0 L206.6 70.0"/><path class="tk big" d="M224.0 120.0 L216.0 120.0"/><path class="tk" d="M210.1 172.0 L206.6 170.0"/><path class="tk" d="M172.0 210.1 L170.0 206.6"/><path class="tk big" d="M120.0 224.0 L120.0 216.0"/><path class="tk" d="M68.0 210.1 L70.0 206.6"/><path class="tk" d="M29.9 172.0 L33.4 170.0"/><path class="tk big" d="M16.0 120.0 L24.0 120.0"/><path class="tk" d="M29.9 68.0 L33.4 70.0"/><path class="tk" d="M68.0 29.9 L70.0 33.4"/><text x="120.0" y="67.0">12</text><text x="178.0" y="125.0">3</text><text x="120.0" y="183.0">6</text><text x="62.0" y="125.0">9</text><path class="ar cm" pathLength="1" d="M120.0 204.0 A84 84 0 0 1 78.0 192.7"/><path class="ar m" pathLength="1" d="M78.0 192.7 A84 84 0 0 1 38.9 141.7"/><path class="ar r" pathLength="1" d="M38.9 141.7 A84 84 0 0 1 78.0 47.3"/><path class="hd" d="M120 120 V94"/><path class="hd" d="M120 120 V158"/><circle class="ct" cx="120" cy="120" r="5"/></svg><ul><li class="cm"><i></i><b>6시 – 7시</b>퇴근길</li><li class="m"><i></i><b>7시 – 8시 반</b>아내와 저녁</li><li class="r"><i></i><b>8시 반 – 11시</b>오프더클락</li></ul></figure>
 </div>
+<p class="tl2n dnn">평일 기준 대략의 시간입니다. 야근하는 날은 아직 있습니다.</p>
 <div class="clock">
 <div><time>아침</time><h3>출근 전 두 시간</h3><p>운동을 하고, 2026년 12월에 시작한 우쿨렐레를 직접 만든 앱으로 연습합니다. 연습하다 불편한 곳이 보이면 그게 다음 개선 거리가 됩니다.</p></div>
-<div><time>낮</time><h3>본업</h3><p>업무 PC에서는 AI를 쓰지 않습니다. 퇴근 후 익힌 수식과 정리 방법을 낮에 직접 씁니다. 1~2주 걸리던 보고서가 이제 2~3일이면 됩니다.</p></div>
+<div><time>낮</time><h3>본업</h3><p>업무 PC에서는 AI를 쓰지 않습니다. 퇴근 후 익힌 수식과 정리 방법을 낮에 직접 씁니다.</p></div>
 <div><time>저녁</time><h3>퇴근 후에는 오프더클락으로</h3><p>아내와 저녁을 먹고 나면 두 번째 일과가 시작됩니다. AI 직원들이 올린 결재를 보고, 다음에 만들 것을 정합니다.</p></div>
 </div>
 </div></section>
 
 <section class="band turn" id="turn"><div class="in">
 <h2>그리고 퇴근 후에는<br>회사를 차렸습니다.</h2>
-<p class="lede">그 시간에 AI를 도구로 쓰는 데서 멈추지 않고, 직원처럼 일하게 하고 싶었습니다. 정관을 쓰고 부서를 나누고 결재 규칙을 만들었습니다. 2026년 12월 17일, <b>사람 한 명과 AI 직원 열다섯 명</b>의 회사가 생겼습니다. 아직은 아무에게도 말하지 않은 회사입니다.</p>
+<p class="lede">그 시간에 AI를 도구로 쓰는 데서 멈추지 않고, 직원처럼 일하게 하고 싶었습니다. 정관을 쓰고 부서를 나누고 결재 규칙을 만들었습니다. 2026년 12월 17일, <b>사람 한 명과 AI 직원 열다섯 명</b>의 회사가 생겼습니다. 아직은 작게 시작한 회사입니다.</p>
 </div></section>
 
 
 <section class="band org" id="org"><div class="in">
 <div class="orgtop"><div><div class="k">회사의 조직</div>
-<h2>대표 → 비서실장 → 팀,<br>실제로 움직이는 건 세 층</h2>
-<p class="lede">이사와 본부장 자리는 일부러 비워 두었습니다. AI를 여러 층으로 쌓으면 비용만 두세 배로 늘 것으로 보았기 때문입니다. <b>그 자리는 규칙이 대신합니다.</b></p></div>
-<svg class="chart" id="orgchart" viewBox="0 0 560 520" role="img" aria-label="조직도. 맨 위 빨간 점이 사람 대표, 그 아래 비서실장, 다시 그 아래 3개 본부에 AI가 맡은 14개 팀이 있다"></svg></div>
+<h2>결정은 대표가 하고,<br>일은 팀이 함께 합니다</h2>
+<p class="lede">저는 방향을 정하고 중요한 결정을 내립니다. 비서실장이 곁에서 저를 돕고, 가벼운 일은 직접 끝냅니다. 프로젝트가 생기면 <b>필요한 팀들이 모여 하나의 결과물</b>을 만듭니다.</p></div>
+<figure class="orgfig"><svg class="chart" id="orgchart" viewBox="0 0 560 520" role="img" aria-label="조직도. 맨 위 빨간 점이 대표, 그 아래 비서실장, 다시 그 아래 3개 본부에 14개 팀이 모여 있다. 빨간 선은 한 프로젝트에서 여러 본부의 팀이 이어서 일한 순서"></svg>
+<figcaption><i></i>빨간 선은 이 홈페이지를 만들 때 이어서 일한 팀들입니다.</figcaption></figure></div>
 <div class="chain">
-<div class="who r">대표</div><div class="what">사람. 방향을 정하고, 돈·공개·되돌릴 수 없는 일을 결재합니다.</div>
-<div class="who">비서실장</div><div class="what">AI. 모든 요청을 접수해 팀을 꾸리고, 중간 규모까지는 스스로 결정한 뒤 보고합니다.</div>
-<div class="who">14개 팀</div><div class="what">AI. 비서실장과 14개 팀을 합쳐 AI 직원 열다섯 명입니다. 각자 매뉴얼을 읽고 일합니다. 팀끼리 직접 말하지 않고 문서로 넘깁니다.</div>
+<div class="who r">대표<small>사람</small></div><div class="what"><p><b>방향과 중요한 결정.</b> 어떤 사업을 시작할지, 무엇을 세상에 내보낼지, 비용이 들거나 되돌릴 수 없는 일은 모두 제가 결정합니다.</p></div>
+<div class="who">비서실장<small>AI</small></div><div class="what"><p><b>대표 곁의 보좌역.</b> 모든 요청을 먼저 받습니다. 간단한 질문과 가벼운 일은 직접 끝내고, 큰일은 필요한 팀을 골라 프로젝트로 꾸립니다. 진행을 챙기고, 제가 결정할 것만 추려서 올립니다.</p></div>
+<div class="who">14개 팀<small>AI</small></div><div class="what"><p><b>분야별 전문가.</b> 팀마다 업무 설명서를 갖고 일합니다. 프로젝트가 생기면 순서를 정해 이어서 일하고, 만든 팀과 검토하는 팀은 늘 다릅니다.</p></div>
 </div>
 <div class="divs" id="divs"></div>
+</div></section>
+
+<section class="band" id="team"><div class="in">
+<div class="k">프로젝트가 생기면</div>
+<h2>한 가지 일에<br>여러 팀이 이어서 붙습니다</h2>
+<p class="lede">팀끼리 따로 놀지 않습니다. 비서실장이 순서를 짜면 앞 팀의 결과물이 다음 팀의 재료가 되고, 마지막 결정은 제가 합니다. 실제로 있었던 두 프로젝트입니다.</p>
+<div class="flows" id="flows"></div>
 </div></section>
 
 <section class="band" id="how"><div class="in">
 <div class="k">일하는 방식</div>
 <h2>누가 정하는지가 먼저 정해져 있습니다</h2>
-<p class="lede">위임전결 규정은 일을 세 갈래로 나눕니다. 막대가 길수록 그 자리가 혼자 끝낼 수 있는 일이 많습니다.</p>
+<p class="lede">위임전결 규정은 일을 세 갈래로 나눕니다. 막대는 그 자리가 스스로 끝내는 일의 양입니다. 대표 몫은 가장 적지만, 되돌릴 수 없는 일은 모두 여기에 모입니다.</p>
 <div class="rules">
 <div class="rule"><div class="bar"><i style="width:100%"></i></div><div class="who">팀 전결</div><h3>방법은 팀이 고릅니다</h3><p>맡은 범위 안의 작업 방식과 도구 선택. 정보가 모자라면 기본값으로 진행하고 보고서에 가정을 적습니다.</p></div>
 <div class="rule"><div class="bar"><i style="width:64%"></i></div><div class="who">비서실장 전결</div><h3>편성과 재작업은 비서실장이</h3><p>중간 규모까지의 팀 편성, 검토에서 반려된 작업의 재작업, 예산 등급 안의 집행, 결재된 내용의 기록.</p></div>
@@ -605,34 +714,40 @@ nav .logo .mark{flex:none;color:var(--ink)}
 </div></section>
 
 <section class="band" id="biz" style="padding-bottom:0"><div class="in">
-<div class="k">사업</div>
-<h2>첫해의 목표는 매출이 아니라<br>쓰는 사람입니다</h2>
-<p class="lede">모든 사업은 대표 결재로 시작했습니다. 광고도, 유료 판매도 넣지 않았습니다. 성과는 <b>이용자 수와 실제 사례</b>로 잽니다.</p>
-<div class="biz" style="margin-top:56px">
-
+<div class="k">오프더클락이 하는 일</div>
+<h2>분야를 가리지 않고,<br>여러 일을 한꺼번에</h2>
+<p class="lede">앱을 고치던 주에 인스타툰을 그리고, 회사 이름을 짓고, 홈페이지를 엽니다. 분야는 달라도 일하는 방식은 같습니다. <b>조사하고, 만들고, 다른 팀이 검토한 뒤 제가 결정합니다.</b></p>
+<div class="traits">
+<div><b>넓게</b><p>새 분야가 생기면 팀을 하나 더 꾸리면 됩니다. 지금은 3개 본부, 14개 팀이 앱부터 그림, 글, 업무 도구까지 맡습니다.</p></div>
+<div><b>정교하게</b><p>만든 팀과 검토하는 팀이 다릅니다. 이 홈페이지도 디자인과 내용을 따로 검토받은 뒤에 열었습니다.</p></div>
+<div><b>빠르게, 동시에</b><p>12월 18일 하루 동안 우쿨렐레 앱 갤럭시판을 배포하고, 다음 해 사업계획과 인스타툰 세계관을 확정했습니다.</p></div>
+</div>
+<div class="caps" id="caps"></div>
+<p class="capn">그중 세 가지를 자세히 소개합니다.</p>
+<div class="biz">
 <article class="item">
 <div>
 <span class="st live">운영 중</span>
 <h3>Wassup Ukulele</h3>
 <p class="d">2026년 12월 우쿨렐레를 시작하며 직접 쓰려고 만들었습니다. 휴대폰 마이크가 내 연주를 듣고, 박마다 맞게 쳤는지와 박자가 빨랐는지 느렸는지를 알려 줍니다. 강사가 곡을 링크로 보내면 수강생이 바로 받아 연습합니다.</p>
-<div class="facts"><div><b>무료</b><span>광고·가입 없음</span></div><div><b>모두</b><span>아이폰·갤럭시 지원</span></div><div><b>9건</b><span>배포된 개선 묶음</span></div></div>
+<div class="facts"><div><b>192개</b><span>코드 운지 수록</span></div><div><b>2종</b><span>아이폰·갤럭시 지원</span></div><div><b>9건</b><span>배포된 개선 묶음</span></div></div>
 </div>
 <div class="pic"><div class="phones"><img src="uke-practice.webp" alt="연습 화면. 지금 칠 가사 줄과 다음 줄, C 코드 운지, 박마다 맞음·틀림 판정"><img src="uke-lib.webp" alt="곡 목록 화면"></div></div>
 </article>
 
 <article class="item">
 <div>
-<span class="st">첫 게시 목표 2027.<span class="st">2027년 1월 19일 첫 게시 목표</span>nbsp;1.<span class="st">2027년 1월 19일 첫 게시 목표</span>nbsp;19.</span>
+<span class="st live">인스타그램 연재 시작</span>
 <h3>인스타툰 「다정맨션」</h3>
 <p class="d">엘리베이터 없는 4층짜리 낡은 맨션에 사는 동물 부부들의 생활툰입니다. 1층 게시판에 붙은 쪽지 한 장이 한 편이 됩니다. 콘티는 AI 팀이 쓰고 그림은 AI가 그립니다. 완성된 한 편은 변환 도구가 블로그·인스타그램·페이스북·스레드에 맞는 글로 한 번에 바꿔 두고, 대표는 확인한 뒤 올립니다.</p>
-<div class="facts"><div><b>화·토</b><span>밤 9시, 주 2회 게시</span></div><div><b>1편 → 4곳</b><span>채널별 글로 한 번에 변환, 게시는 대표가 직접</span></div><div><b>0.08달러</b><span>첫 실제 변환 1편에 든 AI 비용</span></div></div>
+<div class="facts"><div><b>화·토</b><span>밤 9시, 주 2회 게시</span></div><div><b>1편 → 4곳</b><span>채널별 글로 한 번에 변환, 게시는 대표가 직접</span></div><div><b>2쌍</b><span>첫 시즌 주인공 부부, 201호와 302호</span></div></div>
 </div>
 <div class="pic mansion"><img src="mansion.webp" width="980" height="1232" alt="앞면을 잘라 낸 인형의 집처럼 보이는 4층 맨션. 맨 아래 1층 로비에 우편함과 게시판, 2층에 담요를 함께 덮은 두더지 부부, 3층에 저녁을 먹는 하마 부부, 4층은 불 꺼진 빈집과 이삿짐 상자" loading="lazy"></div>
 </article>
 
 <article class="item">
 <div>
-<span class="st">시험판 · 2027년 3분기 조사</span>
+<span class="st">시험판 · 2027년 3분기 사업 검토 예정</span>
 <h3>식물 노트</h3>
 <p class="d">사진으로 식물 이름과 관리법을 찾고, 마지막으로 물 준 날과 계절을 따져 오늘 살필 식물을 알려 줍니다. 서버도 계정도 없이 기록은 내 기기에만 남습니다.</p>
 <div class="facts"><div><b>30종</b><span>내장 도감</span></div><div><b>0개</b><span>가입할 계정</span></div><div><b>내 휴대폰</b><span>기록이 남는 곳</span></div></div>
@@ -644,17 +759,13 @@ nav .logo .mark{flex:none;color:var(--ink)}
 </div></section>
 
 <section class="band num" id="result"><div class="in">
-<div class="k">설립 이후의 기록</div>
-<h2>회사는<br>기록과 함께 자랍니다</h2>
-<p class="lede">새 결정과 새 결과가 생길 때마다 이 기록에 더합니다. 숫자는 결재 기록, 스킬 대장, 저장소 이력에서 셌습니다.</p>
-<p class="asof"><span>마지막 업데이트</span><b>2026년 12월 19일</b></p>
-<div class="nums">
-<div><b>23<small>건</small></b><span>지금까지 대표 결재로 확정된 결정</span></div>
-<div><b>15<small>개</small></b><span>직접 만든 스킬<br>(회사 규칙과 업무 매뉴얼)</span></div>
-<div><b>15<small>건</small></b><span>앱과 회사 문서에 실제로 반영된 변경</span></div>
-<div><b>3<small>번</small></b><span>사업계획이 확정 전에 받은 독립 검토</span></div>
-</div>
-<div class="days" id="days"></div>
+<div class="k">회사 일지</div>
+<h2>하루에도<br>여러 분야가 함께 움직입니다</h2>
+<p class="lede">회사를 세운 날부터 하루 단위로 적습니다. 한 줄이 하루, 칸 하나가 그날 끝낸 일입니다. 새 일이 끝날 때마다 맨 위에 더합니다.</p>
+<p class="asof"><span>마지막 업데이트</span><b>2026년 12월 20일</b></p>
+<div class="nums" id="jnums"></div>
+<div class="jkey" id="jkey"></div>
+<div class="journal" id="journal"></div>
 </div></section>
 
 <section class="band" id="log"><div class="in">
@@ -668,7 +779,7 @@ nav .logo .mark{flex:none;color:var(--ink)}
 <p class="k">같은 걱정을 하는 분께</p>
 <h2>저는 전공도 코딩도 없이 시작했습니다</h2>
 <div class="tips">
-<div><b>자료 대신 방법을 배워 갑니다</b><p>제 업무 PC에서는 AI를 쓸 수 없습니다. 그래서 자료 없이 방법만 배워 가는 법을 고민했고, 그 고민이 실력이 됐습니다.</p></div>
+<div><b>자료 대신 방법을 배워 갑니다</b><p>제 업무 PC에서는 AI를 쓰지 않습니다. 그래서 자료 없이 방법만 배워 가는 법을 고민했고, 그 고민이 실력이 됐습니다.</p></div>
 <div><b>작은 귀찮음 하나부터 시작했습니다</b><p>시작은 엑셀 함수 하나, 오타 찾기 하나였습니다. 매일 반복하는 일 하나를 AI에게 설명해 보는 것으로 충분합니다.</p></div>
 <div><b>잘된 지시는 문서로 남겼습니다</b><p>같은 부탁을 매번 다시 쓰는 대신, 잘된 방식을 업무 설명서로 남겨 AI에게 줬습니다. 그렇게 모인 업무 설명서들이 지금 이 회사의 규칙입니다.</p></div>
 </div>
@@ -679,44 +790,74 @@ nav .logo .mark{flex:none;color:var(--ink)}
 
 
 <section class="band end" id="vision"><div class="in">
-<p class="k" style="color:#9c9c98">앞으로</p>
+<p class="k" style="color:#9c9c98">회사의 방향</p>
 <h2>이 회사는<br>하고 싶던 일에<br>도전하는 곳입니다.</h2>
-<p class="lede">예전엔 엄두도 못 내던 일을 AI와 함께 하나씩 해 봅니다. 앱, 인스타툰, 업무 도구처럼 직접 써 보고 고치는 일을 계속 늘려 갑니다.</p>
+<div class="vstate"><small>비전</small><p>혼자서는 엄두 못 내던 일을,<br class="mb"> AI 팀과 함께 끝까지 해내는 회사</p></div>
+<h3 class="vh">2027년 목표</h3>
 <div class="vis">
-<div><time>2027년 상반기</time><h3>쓰는 사람을 모읍니다</h3><p>무료 우쿨렐레 앱을 동호회와 강사에게 알리고, 「다정맨션」을 정해진 요일에 꾸준히 올립니다. 3월에는 사업마다 성적표를 보고 계속할지 바꿀지 정합니다.</p></div>
-<div><time>2027년 하반기</time><h3>사업을 하나씩 늘립니다</h3><p>쓰는 사람이 모인 서비스는 더 다듬고, 식물 노트처럼 기다리던 다음 사업의 가능성을 따져 봅니다. 될 만한 것은 키우고, 아닌 것은 일찍 접습니다.</p></div>
-<div><time>그다음</time><h3>하고 싶은 일을 늘려 갑니다</h3><p>앱, 인스타툰, 글처럼 혼자서는 시작도 못 하던 일을 하나씩 사업으로 만들어 봅니다. 해 보고 싶은 일이 새로 생기면 회사에 팀을 하나 더 꾸리면 됩니다.</p></div>
+<div><time>목표 1</time><h3>쓰는 사람을 모읍니다</h3><p>우쿨렐레 앱을 동호회와 강사에게 알리고, 실제로 쓰는 사람과 사례를 모읍니다.</p></div>
+<div><time>목표 2</time><h3>정해진 날에 내보냅니다</h3><p>「다정맨션」을 화요일과 토요일 밤에 빠짐없이 올립니다. 꾸준함도 실력으로 봅니다.</p></div>
+<div><time>목표 3</time><h3>새 분야를 하나 더 엽니다</h3><p>3분기에는 식물 노트를 다음 사업으로 따져 봅니다. 분기마다 사업별 성적표를 보고 키울지 접을지 정합니다.</p></div>
 </div>
+<h3 class="vh">일하는 원칙</h3>
+<ol class="vrules">
+<li><b>해 본 적 없는 일부터 고릅니다</b><span>앱도, 인스타툰도, 회사 이름 짓기도 모두 처음이었습니다.</span></li>
+<li><b>작게 내놓고 빨리 고칩니다</b><span>우쿨렐레 앱은 첫 버전을 낸 뒤 아홉 번 고쳐 다시 내보냈습니다.</span></li>
+<li><b>만든 사람과 검토하는 사람을 나눕니다</b><span>AI가 만든 것은 다른 AI 팀이 검토하고, 마지막은 사람이 봅니다.</span></li>
+<li><b>중요한 결정은 사람이 합니다</b><span>AI는 안을 올리고, 결정과 책임은 대표가 집니다.</span></li>
+</ol>
 <p class="vq">AI에 일자리를 빼앗길까 걱정하던 사람이,<br>이제는 AI와 함께<br class="mb"> 하고 싶던 일에 도전합니다.</p>
 <div class="ctas" id="contact"><a class="cta" href="https://github.com/offtheclock-kr" target="_blank" rel="noopener">GitHub에서 작업 보기 ↗</a></div>
 </div></section>
-<footer><div class="in"><span>오프더클락 · <a href="https://github.com/offtheclock-kr" target="_blank" rel="noopener">GitHub</a></span><span>2026년 12월 19일 기준</span></div></footer>
+
+<footer><div class="in"><span>오프더클락 · <a href="https://github.com/offtheclock-kr" target="_blank" rel="noopener">GitHub</a></span><span>2026년 12월 20일 기준</span></div></footer>
 
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const divs=[
-['경영지원본부','회사가 굴러가게 하는 규율',[['기획조정팀','계획·검증 규율'],['품질감사실','독립 검토'],['인사팀','스킬 신설·개편'],['자원관리팀','예산·도구 점검'],['문서고','기록·인계']]],
-['사업개발본부','새 사업을 만드는 곳',[['신사업기획팀','후보 평가·사업성'],['리서치팀','선행 사례 조사'],['개발팀','앱 개발·코드 검토'],['디자인실','화면·그림·영상'],['마케팅실','포지셔닝·카피']]],
-['업무지원본부','대표의 본업 시간을 줄이는 곳',[['문서서식팀','문서 정리'],['문서검토팀','근거 확인'],['업무자동화팀','반복 작업 자동화'],['자료분석팀','자료 정리·분석']]]];
+['경영지원본부','회사가 제대로 굴러가게 지키는 곳',[['기획조정팀','계획·일정 점검'],['품질감사실','만든 팀과 따로 검토'],['인사팀','업무 설명서 관리'],['자원관리팀','AI 비용·도구 관리']]],
+['사업개발본부','새로운 것을 만드는 곳',[['신사업기획팀','아이디어를 사업으로'],['리서치팀','자료·사례 조사'],['개발팀','앱·웹 개발'],['디자인실','화면·로고·홍보물'],['연재그림팀','인스타툰 그림'],['마케팅실','알리는 글과 채널']]],
+['업무지원본부','본업에 쓸 방법을 연구하는 곳',[['문서서식팀','문서 양식 연구'],['문서검토팀','근거 찾는 법'],['업무자동화팀','엑셀 자동화 방법'],['자료분석팀','분석 방법 설계']]]];
 document.getElementById('divs').innerHTML=divs.map(([n,d,t])=>`<div class="div"><h3>${esc(n)}</h3><p>${esc(d)}</p><ul>${t.map(([a,b])=>`<li>${esc(a)}<small>${esc(b)}</small></li>`).join('')}</ul></div>`).join('');
 
 const bud=[['A','한두 줄 질문','',0,''],['B','작은 작업','재작업 1회',3,''],['C','중간 작업','재작업 2회',6,''],['D','큰 작업·대외 문서','재작업 2회',0,'대표가 인원을 지정']];
 document.getElementById('budget').innerHTML=bud.map(([g,t,s,n,x])=>`<div class="row"><div class="g">${g}</div><div class="t">${esc(t)}${s?`<small>${esc(s)}</small>`:''}</div><div class="m">${'<i></i>'.repeat(n)}${n===0&&!x?'<em style="color:var(--mute)">AI 작업자 없이 바로 답</em>':''}${x?`<em>${esc(x)}</em>`:''}</div></div>`).join('');
 
-const days=[
-['12월 19일',['우쿨렐레 앱 <b>전 화면 개선</b>과 꾸준히 쓰게 돕는 기능 배포','원고 한 편을 SNS 4곳용 글로 바꾸는 <b>변환 도구</b> 첫 가동','디자인실 매뉴얼 강화, 회사 소개 페이지 제작'],1],
-['12월 18일',['<b>첫 경영 회의</b>, 결재 5건','2027년 사업계획 확정','우쿨렐레 앱 갤럭시 지원 배포','「다정맨션」 세계관 확정'],0],
-['12월 17일',['<b>회사 설립</b>, 정관 제정','위임전결·예산 등급 승인','회사 규칙을 4층 체계로 정리'],0],
-['12월 4일 – 14일',['<b>우쿨렐레 앱</b> 첫 버전','<b>식물 노트</b> 시험판','개인 프로젝트로 시작'],0]];
-document.getElementById('days').innerHTML=days.map(([d,l,r])=>`<div class="day${r?' new':''}"><time>${d}${r?'<em>최신</em>':''}</time><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const CAT={app:'앱',toon:'인스타툰',brand:'브랜드·홈페이지',tool:'도구',plan:'조사·기획',org:'회사 운영'};
+const J=[
+['12월 20일',[['brand','회사 이름 <b>오프더클락</b>과 로고 확정'],['brand','회사 <b>홈페이지 공개</b>'],['toon','「다정맨션」 <b>1편 인스타그램 게시</b>'],['tool','인스타그램 계정 공식 연결'],['app','우쿨렐레 앱 홈 화면 추가·새 아이콘 배포'],['brand','우쿨렐레 앱 홍보물 최종본']],1],
+['12월 19일',[['app','우쿨렐레 앱 <b>전 화면 개선</b>, 꾸준히 쓰게 돕는 기능 배포'],['tool','원고 한 편을 SNS 네 곳용 글로 바꾸는 <b>변환 도구</b> 첫 가동'],['toon','「다정맨션」 그림체 시험'],['plan','앱을 오래 쓰게 만드는 방법 조사'],['org','디자인실 업무 설명서 강화']],0],
+['12월 18일',[['org','<b>첫 경영 회의</b>, 결재 5건'],['org','다음 해 사업계획 확정'],['app','우쿨렐레 앱 갤럭시 지원 배포'],['toon','「다정맨션」 세계관 확정'],['plan','비슷한 앱 비교와 지원사업 검토']],0],
+['12월 17일',[['org','<b>회사 설립</b>, 정관 제정'],['org','위임전결·예산 등급 승인'],['org','회사 규칙을 4층 체계로 정리']],0],
+['12월 4일 – 14일',[['app','<b>우쿨렐레 앱</b> 첫 버전'],['app','<b>식물 노트</b> 시험판']],0]];
+{const after=J.filter(d=>!/–/.test(d[0]));const n=after.reduce((a,d)=>a+d[1].length,0);const cats=new Set(after.flatMap(d=>d[1].map(x=>x[0])));
+document.getElementById('jnums').innerHTML=`<div><b>${after.length}<small>일</small></b><span>회사를 세운 12월 17일부터</span></div><div><b>${n}<small>건</small></b><span>그사이 끝낸 일</span></div><div><b>${cats.size}<small>개</small></b><span>나흘 동안 움직인 분야</span></div><div><b>15<small>개</small></b><span>비서실장과 14개 팀의 업무 설명서</span></div>`;}
+document.getElementById('jkey').innerHTML=Object.entries(CAT).map(([k,v])=>`<span class="c-${k}"><i></i>${v}</span>`).join('');
+document.getElementById('journal').innerHTML=J.map(([d,l,r])=>`<div class="jd${r?' new':''}"><div class="jh"><time>${d}</time>${r?'<em>최신</em>':''}<small>${/–/.test(d)?'설립 전, 개인 프로젝트':`${l.length}건 · ${new Set(l.map(x=>x[0])).size}개 분야`}</small></div><ul>${l.map(([c,t])=>`<li class="c-${c}"><small>${CAT[c]}</small>${t}</li>`).join('')}</ul></div>`).join('');
+
+const flows=[
+['이 홈페이지',[['비서실장','대표 인터뷰','이야기를 묻고 글의 뼈대를 세움'],['디자인실','시안·로고','방향이 다른 시안을 비교하고 로고를 그림'],['개발팀','페이지 제작','화면과 움직임을 만들어 올림'],['품질감사실','독립 검토','디자인과 내용을 따로 검토해 고칠 점을 냄'],['대표','공개 결정','회사 이름과 공개 범위를 정하고 엶']]],
+['인스타툰 「다정맨션」',[['신사업기획팀','개편안','이전 작품을 접고 새 세계관 세 가지를 제안'],['리서치팀','겹침 확인','비슷한 동물 커플 작품이 있는지 조사'],['연재그림팀','그림 시험','그림체를 정하고 같은 캐릭터가 유지되는지 시험'],['마케팅실','보완','표지와 표정을 피드에서 잘 보이게 다듬음'],['대표','세계관 확정','여러 부부가 사는 맨션으로 결정']]]];
+document.getElementById('flows').innerHTML=flows.map(([t,st])=>`<div class="flow"><h3>${esc(t)}</h3><ol>${st.map(([w,a,b],i)=>`<li${w==='대표'?' class="r"':''}><small>${String(i+1).padStart(2,'0')} · ${esc(w)}</small><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol></div>`).join('');
+
+const caps=[
+['<rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/>','앱','우쿨렐레 연습 앱, 식물 노트','개발팀 · 디자인실'],
+['<rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 12h17M12 3.5v17"/>','인스타툰','「다정맨션」 세계관, 콘티, 그림','연재그림팀 · 신사업기획팀'],
+['<path d="M4 6h9M4 10h7M4 14h9"/><path d="M15 9l5 3-5 3"/><path d="M4 18h16"/>','콘텐츠 변환 도구','원고 한 편을 SNS 네 곳용 글로','개발팀 · 마케팅실'],
+['<circle cx="12" cy="12" r="8.5"/><path d="M12 12V5.5"/><circle cx="12" cy="12" r="1.2"/>','브랜드','회사 이름과 로고, 앱 아이콘','디자인실'],
+['<rect x="2.5" y="4" width="19" height="14" rx="1.5"/><path d="M2.5 8h19M8 21h8"/>','홈페이지','지금 보고 계신 이 페이지','개발팀 · 디자인실'],
+['<path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/>','업무 방법','반복 작업을 줄이는 엑셀 자동화 방법','업무지원본부'],
+['<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/>','조사·기획','비슷한 앱 비교, 지원사업 검토, 사업계획','리서치팀 · 신사업기획팀'],
+['<path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h4"/>','회사 규칙','정관, 위임전결, 업무 설명서 15개','인사팀 · 기획조정팀']];
+document.getElementById('caps').innerHTML=caps.map(([ic,t,d,w])=>`<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ic}</svg><b>${t}</b><p>${d}</p><small>${w}</small></div>`).join('');
 
 const logs=[
-['12월 17일','조직은 대표 → 비서실장 → 팀, 세 층으로만 움직인다','AI를 여러 층으로 쌓으면 비용이 두세 배(추정). 이사·본부장은 규칙으로만 둔다.','승인',''],
-['12월 18일','KPI 초안에 개선 지시','대표 판정형 지표로 전면 개편. \'대표 만족\' 같은 지표는 뺐다.','개선','g'],
-['12월 18일','우쿨렐레 앱은 광고 없이 무료로 배포','첫 프로젝트는 돈보다 사회 기여. 수익화는 이용자가 모인 뒤 다시 결재한다.','승인',''],
+['12월 18일','KPI 초안에 개선 지시','대표가 직접 판정하는 지표로 전면 개편. \'대표 만족\' 같은 지표는 뺐다.','개선','g'],
 ['12월 18일','인스타툰 첫 주 게시 계획 중단','세계관부터 다시. 곰과 여우를 접고 여러 부부가 사는 「다정맨션」으로 갈아엎었다.','반려','b'],
-['12월 19일','유료 이미지 생성 도구는 앞으로도 쓰지 않는다','모든 매뉴얼에서 해당 도구를 지웠다.','결정','g']];
+['12월 19일','유료 이미지 생성 도구는 앞으로도 쓰지 않는다','모든 업무 설명서에서 해당 도구를 지웠다.','결정','g'],
+['12월 20일','첫 회사 이름 후보를 되돌리다','여러 후보를 다시 받아 \'오프더클락\'(근무 시간 밖)으로 정했다.','반려','b'],
+['12월 20일','홈페이지의 설명용 AI 삽화를 모두 빼다','여러 번 다시 그렸지만, 글과 그래프로 보여 주는 쪽이 낫다고 판단했다. 작품 그림만 남겼다.','결정','g']];
 document.getElementById('logs').innerHTML=logs.map(([d,t,s,st,x])=>`<div class="e"><time>${d}</time><p>${esc(t)}<small>${esc(s)}</small></p><div class="stamp ${x}">${st}</div></div>`).join('');
 
 
@@ -737,12 +878,20 @@ document.getElementById('steps').innerHTML=st.map(([t,d,q,v],i)=>`<li><div class
 {const st=document.querySelector('.staff i');if(st)st.innerHTML='<span class="dot"></span>'.repeat(15);}
 document.querySelector('.live i').innerHTML='<span></span>'.repeat(15);
 const svg=document.getElementById('orgchart');
-const W=560,cx=280;
-const groups=[[100,5,'경영지원'],[280,5,'사업개발'],[460,4,'업무지원']];
-let h=`<path class="e" d="M${cx} 64 V150"/><path class="e" d="M${cx} 180 V222 M100 222 H460"/>`;
-groups.forEach(([x,n,label])=>{h+=`<path class="e" d="M${x} 222 V258"/>`;for(let i=0;i<n;i++){const y=290+i*44;if(i>0)h+=`<path class="e" d="M${x} ${y-44+9} V${y-9}"/>`;else h+=`<path class="e" d="M${x} 258 V${y-9}"/>`;h+=`<circle class="n" cx="${x}" cy="${y}" r="9"/>`}h+=`<text x="${x}" y="${290+n*44+14}" text-anchor="middle">${label}</text>`});
-h+=`<circle class="boss" cx="${cx}" cy="44" r="20"/><text class="bt" x="${cx+34}" y="49">대표 · 사람</text>`;
-h+=`<circle class="n" cx="${cx}" cy="165" r="14"/><text class="bt" x="${cx+28}" y="170">비서실장 · AI</text>`;
+const cx=280;
+const groups=[[95,4,'경영지원'],[280,6,'사업개발'],[465,4,'업무지원']];
+const pos={};let h=`<path class="e" d="M${cx} 60 V138"/>`;
+groups.forEach(([x,n],gi)=>{h+=`<path class="e" d="M${cx} 166 L${x} ${gi===1?292:300}"/>`});
+groups.forEach(([x,n,label],gi)=>{const cy=370,r=n>4?58:48;pos[gi]=[];
+ h+=`<circle class="ring" cx="${x}" cy="${cy}" r="${r+22}"/>`;
+ for(let i=0;i<n;i++){const a=-Math.PI/2+i*2*Math.PI/n;const px=x+r*Math.cos(a),py=cy+r*Math.sin(a);pos[gi].push([px,py]);}
+ h+=`<text x="${x}" y="${cy+r+58}" text-anchor="middle">${label} ${n}</text>`;});
+h+=`<circle class="boss" cx="${cx}" cy="40" r="20"/><text class="bt" x="${cx+34}" y="47">대표</text>`;
+h+=`<circle class="n" cx="${cx}" cy="152" r="14"/><text class="bt" x="${cx+28}" y="159">비서실장</text>`;
+const P=[[cx,152],pos[1][0],pos[1][4],pos[0][1],[cx,152],[cx,40]];
+h+=`<path class="p" pathLength="1" d="M${P.map(q=>q.map(v=>v.toFixed(1)).join(' ')).join(' L')}"/>`;
+groups.forEach((g,gi)=>pos[gi].forEach(([px,py])=>{h+=`<circle class="n" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="9"/>`}));
+[pos[1][0],pos[1][4],pos[0][1]].forEach(([px,py])=>{h+=`<circle class="hit" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="9"/>`});
 svg.innerHTML=h;
 }
 
@@ -750,10 +899,10 @@ svg.innerHTML=h;
 const PAGES=[
 ['story','나의 이야기','엑셀 함수 하나에 쩔쩔매던 직장인',['story']],
 ['change','달라진 일','AI를 쓰기 전과 후',['proof','day']],
-['company','AI 회사','사람 한 명과 AI 직원 열다섯 명이 일하는 방식',['turn','org','how','log']],
-['work','만든 것들','앱과 인스타툰',['biz']],
-['record','기록','설립 이후 계속 더하는 결정과 결과',['result']],
-['next','앞으로','같은 고민을 하는 분께, 그리고 다음 도전',['you','vision']]];
+['company','AI 회사','사람 한 명과 AI 직원 열다섯 명이 일하는 방식',['turn','org','team','how','log']],
+['work','만든 것들','앱부터 인스타툰, 회사 규칙까지',['biz']],
+['record','회사 일지','회사를 세운 날부터 하루 단위로 적습니다',['result']],
+['next','앞으로','같은 걱정을 하는 분께, 그리고 회사의 방향',['you','vision']]];
 const hero=document.getElementById('top');hero.dataset.page='home';
 const foot=document.querySelector('footer');
 PAGES.forEach(([id,name,sub,secs],i)=>{
@@ -768,7 +917,7 @@ PAGES.forEach(([id,name,sub,secs],i)=>{
  pg.innerHTML=`<div class="in">${nx?`<a class="nx" href="#/${nx[0]}"><small>다음</small><b>${nx[1]} →</b></a>`:`<a class="nx" href="#/"><small>처음으로</small><b>첫 화면 →</b></a>`}<a class="hm" href="#/">첫 화면으로</a></div>`;
  last.after(pg);
 });
-const legacy={top:'',split:'story',story:'story',proof:'change',day:'change/day',turn:'company',org:'company/org',how:'company/how',log:'company/log',biz:'work',result:'record',you:'next',vision:'next/vision',contact:'next/contact'};
+const legacy={top:'',split:'story',story:'story',proof:'change',day:'change/day',turn:'company',org:'company/org',team:'company/team',how:'company/how',log:'company/log',biz:'work',result:'record',you:'next',vision:'next/vision',contact:'next/contact'};
 const nav=document.querySelector('body>nav'),mb=nav.querySelector('.menu-b');
 mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
 function route(){
@@ -791,7 +940,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#/"]');
 {
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
 document.documentElement.classList.add('mo');
-const sel='.cmp,.rules,.stair,.dots,.tl2,#orgchart,.budget,.nums,.wins,.days';
+const sel='.cmp,.rules,.stair,.dots,.tl2,.dn,#orgchart,.budget,.nums,.wins,.days,.flow,.journal,.caps,.traits,.vis,.vrules';
 const groups=[...document.querySelectorAll(sel)];
 const idx=(g,q)=>g.querySelectorAll(q).forEach((el,i)=>el.style.setProperty('--i',i));
 groups.forEach(g=>{
@@ -800,9 +949,12 @@ groups.forEach(g=>{
  if(g.matches('.stair'))idx(g,'.sb i');
  if(g.matches('.dots'))idx(g,'i');
  if(g.matches('.tl2'))idx(g,'.sg');
+ if(g.matches('.dn'))idx(g,'.ar');
  if(g.matches('.budget'))idx(g,'.m i');
  if(g.matches('#orgchart')){let k=0;g.querySelectorAll('circle,path,text').forEach(el=>{el.style.setProperty('--i',el.tagName==='circle'?k++:Math.max(0,k-1))})}
- if(g.matches('.nums,.wins,.days,.rules')){g.classList.add('rise');[...g.children].forEach((c,i)=>c.style.setProperty('--i',i))}
+ if(g.matches('.flow'))idx(g,'li');
+ if(g.matches('.journal'))idx(g,'li');
+ if(g.matches('.nums,.wins,.days,.rules,.caps,.traits,.vis,.vrules')){g.classList.add('rise');[...g.children].forEach((c,i)=>c.style.setProperty('--i',i))}
 });
 const fmt=(n,d)=>d?n.toFixed(d):Math.round(n).toLocaleString('ko-KR');
 function count(g){g.querySelectorAll(':scope>div>b').forEach(b=>{const t=b.firstChild;if(!t||t.nodeType!==3)return;const m=t.nodeValue.match(/^(\d[\d,]*)(.*)$/);if(!m)return;const end=+m[1].replace(/,/g,''),rest=m[2];if(!b.dataset.v)b.dataset.v=t.nodeValue;const t0=performance.now(),D=1100;const step=now=>{const k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3);t.nodeValue=fmt(end*e)+rest;if(k<1)requestAnimationFrame(step);else t.nodeValue=b.dataset.v};requestAnimationFrame(step)})}
