@@ -587,6 +587,26 @@ footer .in{align-items:center}
 .mo .journal li{opacity:0;transform:scale(.94);transition:opacity .4s ease calc(var(--i,0)*45ms),transform .45s cubic-bezier(.3,1.4,.5,1) calc(var(--i,0)*45ms)}
 .mo .journal.mo-on li{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.mo *{transition:none!important;transform:none!important;opacity:1!important}}
+/* 글자 크기 4단계·라벨 통일 (v11) — 페이지 제목 64 / 구간 제목 48 / 큰 카드 제목 24 / 작은 제목 18 / 라벨 14 */
+:root{--t1:clamp(40px,5.2vw,64px);--t2:clamp(30px,3.6vw,48px);--t3:clamp(21px,2vw,24px);--t4:18px}
+.phead h1{font-size:var(--t1)}
+section h2,.chap h2,.jt h2,.orgtop h2,.turn h2,.end h2,#biz h2,.item h3,.pager a.nx b{font-size:var(--t2)!important;line-height:1.18}
+.vis h3,.tips b,.clock h3,.axh{font-size:var(--t3)}
+h3,.div h3,.rule h3,.flow h3,.steps h3,.wins h3,.tiles b,.skills b,.vrules b,.docx .dh b{font-size:var(--t4)}
+.k,.phead small,.chap .yr,.jt .yr,.vis time,.next time,.clock time,.dl,.tn,.pager a.nx small,.tiles small,.vstate small,.end .vh{font-size:14px!important;font-weight:700!important;letter-spacing:.02em}
+.end .vh,.vstate small,.vis time{color:#9c9c98}
+.vis .vn{display:block;margin:14px 0 2px;font-size:clamp(40px,4.4vw,56px);font-weight:800;letter-spacing:-.05em;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.vis .vn small{font-size:.42em;margin-left:3px;letter-spacing:-.02em}
+.vis .vu{display:block;color:#9c9c98;font-size:15px;margin-bottom:18px}
+.traits b,.chain .who,.cmp .row b,.budget .g,.day time,.jh time{font-size:var(--t3)}
+.caps b,.flow li b{font-size:var(--t4)}
+@media(max-width:600px){.dn h3{font-size:var(--t4)}}
+.who small,.flow li small,.caps small,.log time,.tiles small{font-size:14px!important;font-weight:700!important}
+/* 예외: 숫자 강조(.nums b, .item .facts b, .vis .vn)와 첫 화면 문구(.hook), 일지 칸 라벨(13px)은 크기 단계 밖 */
+.journal li small{font-size:13px}
+.vis .vn{font-variant-numeric:normal}
+.applink{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:20px;padding:0 20px;border-radius:99px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.applink:hover{background:var(--ink);color:var(--bg)}
 </style>
 </head>
 <body>
@@ -749,6 +769,7 @@ footer .in{align-items:center}
 <span class="st live">운영 중</span>
 <h3>Wassup Ukulele</h3>
 <p class="d">2026년 12월 우쿨렐레를 시작하며 직접 쓰려고 만들었습니다. 휴대폰 마이크가 내 연주를 듣고, 박마다 맞게 쳤는지와 박자가 빨랐는지 느렸는지를 알려 줍니다. 강사가 곡을 링크로 보내면 수강생이 바로 받아 연습합니다.</p>
+<a class="applink" href="https://cjh870619-star.github.io/WassupUkulele/" target="_blank" rel="noopener">앱 열어 보기 ↗</a>
 <div class="facts"><div><b>192개</b><span>코드 운지 수록</span></div><div><b>2종</b><span>아이폰·갤럭시 지원</span></div><div><b>9건</b><span>배포된 개선 묶음</span></div></div>
 </div>
 <div class="pic"><div class="phones"><img src="uke-practice.webp" alt="연습 화면. 지금 칠 가사 줄과 다음 줄, C 코드 운지, 박마다 맞음·틀림 판정"><img src="uke-lib.webp" alt="곡 목록 화면"></div></div>
@@ -758,8 +779,8 @@ footer .in{align-items:center}
 <div>
 <span class="st live">인스타그램 연재 시작</span>
 <h3>인스타툰 「다정맨션」</h3>
-<p class="d">엘리베이터 없는 4층짜리 낡은 맨션에 사는 동물 부부들의 생활툰입니다. 1층 게시판에 붙은 쪽지 한 장이 한 편이 됩니다. 콘티는 AI 팀이 쓰고 그림은 AI가 그립니다. 완성된 한 편은 변환 도구가 블로그·인스타그램·페이스북·스레드에 맞는 글로 한 번에 바꿔 두고, 대표는 확인한 뒤 올립니다.</p>
-<div class="facts"><div><b>화·토</b><span>밤 9시, 주 2회 게시</span></div><div><b>1편 → 4곳</b><span>채널별 글로 한 번에 변환, 게시는 대표가 직접</span></div><div><b>2쌍</b><span>첫 시즌 주인공 부부, 201호와 302호</span></div></div>
+<p class="d">엘리베이터 없는 4층짜리 낡은 맨션에 사는 동물 부부들의 생활툰입니다. 1층 게시판에 붙은 쪽지 한 장이 한 편이 됩니다. 콘티는 AI 팀이 쓰고 그림은 AI가 그립니다. 완성된 한 편은 변환 도구가 블로그·인스타그램·페이스북·스레드에 맞는 글로 한 번에 바꿔 두고, 인스타그램은 대표가 결재하면 정해진 시각에 자동으로 올라갑니다.</p>
+<div class="facts"><div><b>화·토</b><span>밤 9시, 주 2회 게시</span></div><div><b>1편 → 4곳</b><span>채널별 글로 한 번에 변환, 대표 결재 뒤 게시</span></div><div><b>2쌍</b><span>첫 시즌 주인공 부부, 201호와 302호</span></div></div>
 </div>
 <div class="pic mansion"><img src="mansion.webp" width="980" height="1232" alt="앞면을 잘라 낸 인형의 집처럼 보이는 4층 맨션. 맨 아래 1층 로비에 우편함과 게시판, 2층에 담요를 함께 덮은 두더지 부부, 3층에 저녁을 먹는 하마 부부, 4층은 불 꺼진 빈집과 이삿짐 상자" loading="lazy"></div>
 </article>
@@ -781,7 +802,7 @@ footer .in{align-items:center}
 <div class="k">하루 단위 기록</div>
 <h2>하루에도<br>여러 분야가 함께 움직입니다</h2>
 <p class="lede">회사를 세운 날부터 하루 단위로 적습니다. 한 줄이 하루, 칸 하나가 그날 끝낸 일입니다. 새 일이 끝날 때마다 맨 위에 더합니다.</p>
-<p class="asof"><span>마지막 업데이트</span><b>2026년 12월 20일</b></p>
+<p class="asof"><span>마지막 업데이트</span><b>2026년 12월 22일</b></p>
 <div class="nums" id="jnums"></div>
 <div class="jkey" id="jkey"></div>
 <div class="journal" id="journal"></div>
@@ -814,9 +835,9 @@ footer .in{align-items:center}
 <div class="vstate"><small>비전</small><p>혼자서는 엄두 못 내던 일을,<br class="mb"> AI 팀과 함께 끝까지 해내는 회사</p></div>
 <h3 class="vh">2027년 목표</h3>
 <div class="vis">
-<div><time>목표 1</time><h3>쓰는 사람을 모읍니다</h3><p>우쿨렐레 앱을 동호회와 강사에게 알리고, 실제로 쓰는 사람과 사례를 모읍니다.</p></div>
-<div><time>목표 2</time><h3>정해진 날에 내보냅니다</h3><p>「다정맨션」을 화요일과 토요일 밤에 빠짐없이 올립니다. 꾸준함도 실력으로 봅니다.</p></div>
-<div><time>목표 3</time><h3>새 분야를 하나 더 엽니다</h3><p>3분기에는 식물 노트를 다음 사업으로 따져 봅니다. 분기마다 사업별 성적표를 보고 키울지 접을지 정합니다.</p></div>
+<div><time>목표 1</time><b class="vn">300<small>명</small></b><span class="vu">누적 이용자 300명, 그중 수업에 쓰는 강사·동호회 5곳</span><h3>쓰는 사람을 모읍니다</h3><p>우쿨렐레 앱을 동호회와 강사에게 알리고, 실제로 쓰는 사람과 사례를 모읍니다.</p></div>
+<div><time>목표 2</time><b class="vn">100<small>편</small></b><span class="vu">「다정맨션」 2027년 게시 편수(화·토 주 2회)</span><h3>정해진 날에 내보냅니다</h3><p>「다정맨션」을 화요일과 토요일 밤에 빠짐없이 올립니다. 꾸준함도 실력으로 봅니다.</p></div>
+<div><time>목표 3</time><b class="vn">3<small>건</small></b><span class="vu">새 사업 후보 검토, 그중 1건 출시</span><h3>새 분야를 하나 더 엽니다</h3><p>3분기에는 식물 노트를 다음 사업으로 따져 봅니다. 분기마다 사업별 성적표를 보고 키울지 접을지 정합니다.</p></div>
 </div>
 <h3 class="vh">일하는 원칙</h3>
 <ol class="vrules">
@@ -829,7 +850,7 @@ footer .in{align-items:center}
 <div class="ctas" id="contact"><a class="cta" href="https://github.com/offtheclock-kr" target="_blank" rel="noopener">GitHub에서 작업 보기 ↗</a></div>
 </div></section>
 
-<footer><div class="in"><span>오프더클락 · <a href="https://github.com/offtheclock-kr" target="_blank" rel="noopener">GitHub</a></span><span>2026년 12월 20일 기준</span></div></footer>
+<footer><div class="in"><span>오프더클락 · <a href="https://github.com/offtheclock-kr" target="_blank" rel="noopener">GitHub</a></span><span>2026년 12월 22일 기준</span></div></footer>
 
 <script>
 {
@@ -845,13 +866,15 @@ document.getElementById('budget').innerHTML=bud.map(([g,t,s,n,x])=>`<div class="
 
 const CAT={app:'앱',toon:'인스타툰',brand:'브랜드·홈페이지',tool:'도구',plan:'조사·기획',org:'회사 운영'};
 const J=[
-['12월 20일',[['brand','회사 이름 <b>오프더클락</b>과 로고 확정'],['brand','회사 <b>홈페이지 공개</b>'],['toon','「다정맨션」 <b>1편 인스타그램 게시</b>'],['tool','인스타그램 계정 공식 연결'],['app','우쿨렐레 앱 홈 화면 추가·새 아이콘 배포'],['brand','우쿨렐레 앱 홍보물 최종본']],1],
+['12월 22일',[['brand','홈페이지 <b>2027년 목표 숫자</b>와 제목 체계 정리'],['brand','홈페이지에 우쿨렐레 앱 바로가기 연결']],1],
+['12월 21일',[['app','우쿨렐레 앱 <b>곡 가져오기 개선안</b> 확정·개발 착수'],['org','진행 중인 일 다섯 갈래를 인계 메모로 정리']],0],
+['12월 20일',[['brand','회사 이름 <b>오프더클락</b>과 로고 확정'],['brand','회사 <b>홈페이지 공개</b>'],['toon','「다정맨션」 <b>1편 인스타그램 게시</b>'],['tool','인스타그램 계정 공식 연결'],['app','우쿨렐레 앱 홈 화면 추가·새 아이콘 배포'],['brand','우쿨렐레 앱 홍보물 최종본'],['tool','대표 결재 뒤 <b>인스타그램 자동 게시</b> 첫 성공(「다정맨션」 2편)']],0],
 ['12월 19일',[['app','우쿨렐레 앱 <b>전 화면 개선</b>, 꾸준히 쓰게 돕는 기능 배포'],['tool','원고 한 편을 SNS 네 곳용 글로 바꾸는 <b>변환 도구</b> 첫 가동'],['toon','「다정맨션」 그림체 시험'],['plan','앱을 오래 쓰게 만드는 방법 조사'],['org','디자인실 업무 설명서 강화']],0],
 ['12월 18일',[['org','<b>첫 경영 회의</b>, 결재 5건'],['org','다음 해 사업계획 확정'],['app','우쿨렐레 앱 갤럭시 지원 배포'],['toon','「다정맨션」 세계관 확정'],['plan','비슷한 앱 비교와 지원사업 검토']],0],
 ['12월 17일',[['org','<b>회사 설립</b>, 정관 제정'],['org','위임전결·예산 등급 승인'],['org','회사 규칙을 4층 체계로 정리']],0],
 ['12월 4일 – 14일',[['app','<b>우쿨렐레 앱</b> 첫 버전'],['app','<b>식물 노트</b> 시험판']],0]];
 {const after=J.filter(d=>!/–/.test(d[0]));const n=after.reduce((a,d)=>a+d[1].length,0);const cats=new Set(after.flatMap(d=>d[1].map(x=>x[0])));
-document.getElementById('jnums').innerHTML=`<div><b>${after.length}<small>일</small></b><span>회사를 세운 12월 17일부터</span></div><div><b>${n}<small>건</small></b><span>그사이 끝낸 일</span></div><div><b>${cats.size}<small>개</small></b><span>나흘 동안 움직인 분야</span></div><div><b>15<small>개</small></b><span>비서실장과 14개 팀의 업무 설명서</span></div>`;}
+document.getElementById('jnums').innerHTML=`<div><b>${after.length}<small>일</small></b><span>12월 17일 설립부터</span></div><div><b>${n}<small>건</small></b><span>그사이 끝낸 일</span></div><div><b>${cats.size}<small>개</small></b><span>그사이 움직인 분야</span></div><div><b>15<small>개</small></b><span>비서실장과 14개 팀의 업무 설명서</span></div>`;}
 document.getElementById('jkey').innerHTML=Object.entries(CAT).map(([k,v])=>`<span class="c-${k}"><i></i>${v}</span>`).join('');
 document.getElementById('journal').innerHTML=J.map(([d,l,r])=>`<div class="jd${r?' new':''}"><div class="jh"><time>${d}</time>${r?'<em>최신</em>':''}<small>${/–/.test(d)?'설립 전, 개인 프로젝트':`${l.length}건 · ${new Set(l.map(x=>x[0])).size}개 분야`}</small></div><ul>${l.map(([c,t])=>`<li class="c-${c}"><small>${CAT[c]}</small>${t}</li>`).join('')}</ul></div>`).join('');
 
