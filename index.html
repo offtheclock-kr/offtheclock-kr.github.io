@@ -612,7 +612,7 @@ h3,.div h3,.rule h3,.flow h3,.steps h3,.wins h3,.tiles b,.skills b,.vrules b,.do
 .applink{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:20px;padding:0 20px;border-radius:99px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
 .applink:hover{background:var(--ink);color:var(--bg)}
 .item h3.ih{display:flex;align-items:center;gap:14px}.aicon{width:56px;height:56px;border-radius:13px;flex:none;box-shadow:0 1px 2px rgba(0,0,0,.12)}@media(max-width:720px){.aicon{width:44px;height:44px;border-radius:10px}}
-.pv{position:relative;flex:none;align-self:flex-start;margin-top:6px}.pv video{display:block;height:calc(clamp(380px,46vw,560px) - clamp(28px,4vw,52px) - 34px);width:auto;max-width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;box-shadow:0 0 0 7px #16161a;background:#16161a}.pvs{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font:700 13px/1 Pretendard,sans-serif;padding:9px 14px;border-radius:99px;border:0;background:rgba(22,22,26,.78);color:#fff;cursor:pointer;white-space:nowrap}.phones .pv+img{margin-top:60px}
+.pv{position:relative;flex:none;align-self:flex-start;margin-top:6px}.pv video{display:block;height:calc(clamp(380px,46vw,560px) - clamp(28px,4vw,52px) - 34px);width:auto;max-width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;box-shadow:0 0 0 7px #16161a;background:#16161a}.pvb{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:6px}.pvb button{font:700 13px/1 Pretendard,sans-serif;padding:9px 14px;border-radius:99px;border:0;background:rgba(22,22,26,.78);color:#fff;cursor:pointer;white-space:nowrap}.phones .pv+img{margin-top:60px}@media(max-width:720px){.phones.g{gap:18px}.phones .pv+img{width:38%}}
 </style>
 </head>
 <body>
@@ -803,7 +803,7 @@ h3,.div h3,.rule h3,.flow h3,.steps h3,.wins h3,.tiles b,.skills b,.vrules b,.do
 <p class="d">사진으로 식물 이름을 찾고, 물 준 날과 흙이 젖었던 기록을 따져 오늘 살필 식물과 물·비료·분갈이 때를 알려 줍니다. 사진을 여러 장 올리면 종류별로 묶어 한꺼번에 등록하고, 물 주기 같은 관리법에는 근거 기관을 함께 보여 줍니다. 서버도 계정도 없이 기록은 내 기기에만 남습니다.</p>
 <div class="facts"><div><b>52종</b><span>그림까지 직접 만든 내장 도감</span></div><div><b>0개</b><span>가입할 계정</span></div><div><b>내 휴대폰</b><span>기록이 남는 곳</span></div></div>
 </div>
-<div class="pic"><div class="phones g"><div class="pv"><video class="pvid" src="media/plant-promo.mp4" poster="media/plant-promo.jpg" muted loop playsinline preload="metadata" aria-label="식물 노트 15초 소개 영상. 오늘 물 줄 화분이 맨 위에, 한 번 눌러 기록, 아직 젖었으면 이틀 뒤 다시, 우리 집 화분을 한눈에"></video><button class="pvs" type="button" aria-pressed="false">소리 켜기</button></div><img src="plant-list.webp" alt="식물 노트 도감 화면. 흔한 실내식물·꽃 52종 목록, 몬스테라, 스킨답서스, 산세베리아"></div></div>
+<div class="pic"><div class="phones g"><div class="pv"><video class="pvid" src="media/plant-promo.mp4" poster="media/plant-promo.jpg" muted loop playsinline preload="metadata" aria-label="식물 노트 15초 소개 영상. 오늘 물 줄 화분이 맨 위에, 한 번 눌러 기록, 아직 젖었으면 이틀 뒤 다시, 우리 집 화분을 한눈에"></video><div class="pvb"><button class="pvp" type="button">멈춤</button><button class="pvs" type="button" aria-pressed="false">소리 켜기</button></div></div><img src="plant-list.webp" alt="식물 노트 도감 화면. 흔한 실내식물·꽃 52종 목록, 몬스테라, 스킨답서스, 산세베리아"></div></div>
 </article>
 </div>
 <p style="color:var(--mute);font-size:15px;padding:18px 0 clamp(56px,8vw,110px)">앱 화면은 실제 화면을 그대로 가져왔고, 다정맨션 그림은 인스타툰과 같은 그림체로 AI가 그렸습니다.</p>
@@ -1034,9 +1034,9 @@ reset();addEventListener('hashchange',()=>requestAnimationFrame(reset));
 </script>
 <script>
 (()=>{const v=document.querySelector('.pvid'),b=document.querySelector('.pvs');if(!v)return;
-b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'소리 켜기':'소리 끄기';b.setAttribute('aria-pressed',String(!v.muted));if(v.paused)v.play().catch(()=>{})});
+b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'소리 켜기':'소리 끄기';b.setAttribute('aria-pressed',String(!v.muted));if(v.paused)v.play().catch(()=>{})});const pb=document.querySelector('.pvp');const sync=()=>{pb.textContent=v.paused?'재생':'멈춤'};v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();pb.addEventListener('click',()=>{if(v.paused){delete v.dataset.stop;v.play().catch(()=>{})}else{v.dataset.stop=1;v.pause()}});
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.4}).observe(v)}})();
+if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!v.dataset.stop)v.play().catch(()=>{});else if(!e.isIntersecting)v.pause()}),{threshold:.4}).observe(v)}})();
 </script>
 </body>
 </html>
