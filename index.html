@@ -811,10 +811,10 @@ h3,.div h3,.rule h3,.flow h3,.steps h3,.wins h3,.tiles b,.skills b,.vrules b,.do
 <div>
 <span class="st live">우리 집에서 사용 중</span>
 <h3 class="ih"><img class="aicon" src="icon-ledger.png" width="56" height="56" alt="">가계부</h3>
-<p class="d">가족이 함께 쓰려고 만든 가계부입니다. 열면 대출이나 관리비 같은 고정 지출을 뺀 이번 달 남은 예산이 가장 먼저 보이고, 분류마다 얼마나 남았는지, 너무 빨리 쓰고 있지는 않은지 알려 줍니다. 내역을 넣을 때는 저장한 뒤 남을 돈을 미리 보여 줍니다. 덜 쓴 예산은 다음 달로 넘길 수 있습니다.</p>
+<p class="d">가족이 함께 쓰려고 만든 가계부입니다. 열면 대출이나 관리비 같은 고정 지출을 뺀 이번 달 남은 예산이 가장 먼저 보이고, 분류마다 얼마나 남았는지, 너무 빨리 쓰고 있지는 않은지 알려 줍니다. 내역을 넣을 때는 저장한 뒤 남을 돈을 미리 보여 줍니다. 덜 쓴 예산은 다음 달로 넘길 수 있고, 예산은 해마다 따로 둡니다.</p>
 <div class="facts"><div><b>첫 화면</b><span>이번 달 남은 예산</span></div><div><b>저장 전</b><span>쓰고 나면 남을 돈 확인</span></div><div><b>엑셀</b><span>가져오기와 내보내기</span></div></div>
 </div>
-<div class="pic"><div class="phones"><img src="ledger-home.webp" alt="가계부 첫 화면(견본 금액). 남은 예산 646,000원과 식비, 생활비, 교통·차량 등 분류별 남은 돈"><img src="ledger-entry.webp" alt="내역 추가 화면(견본 금액). 외식 12,500원을 넣으면 저장한 뒤 39,500원이 남는다고 알려 줌"></div></div>
+<div class="pic"><div class="phones g"><div class="pv"><video src="media/ledger-promo.mp4" poster="media/ledger-promo.jpg" muted loop playsinline preload="metadata" aria-label="가계부 15초 소개 영상(견본 금액). 남은 예산이 맨 위에, 분류마다 남은 돈, 저장하기 전에 남을 돈 확인, 덜 쓴 돈을 다음 달로"></video><div class="pvb"><button class="pvp" type="button">멈춤</button><button class="pvs" type="button" aria-pressed="false">소리 켜기</button></div></div><img src="ledger-home.webp" alt="가계부 첫 화면(견본 금액). 남은 예산 646,000원과 식비, 생활비, 교통·차량 등 분류별 남은 돈"></div></div>
 </article>
 </div>
 <p style="color:var(--mute);font-size:15px;padding:18px 0 clamp(56px,8vw,110px)">앱 화면은 실제 화면을 그대로 가져왔고(가계부의 금액은 견본), 다정맨션 그림은 인스타툰과 같은 그림체로 AI가 그렸습니다.</p>
@@ -888,7 +888,7 @@ document.getElementById('budget').innerHTML=bud.map(([g,t,s,n,x])=>`<div class="
 
 const CAT={app:'앱',toon:'인스타툰',brand:'브랜드·홈페이지',tool:'도구',plan:'조사·기획',org:'회사 운영'};
 const J=[
-['12월 27일',[['app','가계부 앱 <b>새 화면과 아이콘</b>, 남은 예산을 첫 화면에'],['app','가계부 앱 <b>새 로고</b>와 여는 장면, 덜 쓴 예산 다음 달로 넘기기'],['brand','홈페이지에 가계부 앱 <b>소개</b>']],1],
+['12월 27일',[['app','가계부 앱 <b>새 화면과 아이콘</b>, 남은 예산을 첫 화면에'],['app','가계부 앱 <b>새 로고</b>와 여는 장면, 덜 쓴 예산 다음 달로 넘기기'],['app','가계부 앱 <b>연도별 예산</b>, 지난해 달은 지난해 예산으로'],['brand','홈페이지에 가계부 앱 <b>소개와 영상</b>']],1],
 ['12월 26일',[['app','식물 노트 <b>새 로고와 화면 디자인</b>'],['app','식물 노트 사진 여러 장 <b>한꺼번에 등록</b>, 품종 39개 고르기'],['app','가계부 앱 v2.1 배포'],['brand','홈페이지 앱 소개 현행화'],['brand','홈페이지에 식물 노트·우쿨렐레 <b>소개 영상</b>']]],
 ['12월 25일',[['app','우쿨렐레 앱 <b>곡 받기 107곡</b>, 저작권 만료곡 편곡'],['app','우쿨렐레 앱 <b>박자 판정 오류</b> 12%에서 1% 미만으로(가상 연주 시험)'],['app','식물 노트 비료·분갈이 때 알림, 물 주기 근거 표시'],['app','식물 노트 도감 50종, 물방울 친구 응원'],['org','가계부 앱을 회사에서 관리 시작'],['plan','새 사업 후보 사업화 검토']],0],
 ['12월 24일',[['brand','홈페이지 <b>문구·접근성 점검</b>']],0],
