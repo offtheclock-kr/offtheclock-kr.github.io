@@ -17,7 +17,7 @@
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0d0d0d);--ink:light-dark(#0d0d0d,#f2f2f0);--mute:light-dark(#646464,#9c9c98);--line:light-dark(#e6e6e3,#262624);--soft:light-dark(#f4f4f1,#171716);
---red:#e5322d;--red2:#c4231f;--dark:#0d0d0d;--on:#f2f2f0}
+--red:#e5322d;--red2:light-dark(#c4231f,#f0564f);--dark:#0d0d0d;--on:#f2f2f0}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px;scroll-behavior:smooth}
@@ -989,7 +989,17 @@ PAGES.forEach(([id,name,sub,secs],i)=>{
 const legacy={top:'',split:'story',story:'story',proof:'change',day:'change/day',turn:'company',org:'company/org',team:'company/team',how:'company/how',log:'company/log',biz:'work',result:'record',you:'next',vision:'next/vision',contact:'next/contact'};
 const nav=document.querySelector('body>nav'),mb=nav.querySelector('.menu-b');
 mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
-function route(){
+// 뒤로·앞으로 가기와 새로고침 때 읽던 위치로 돌아간다. 방문 기록마다 번호를 붙여 위치를 적어 둔다
+history.scrollRestoration='manual';
+let pos={},key;
+try{pos=JSON.parse(sessionStorage.getItem('pos'))||{}}catch(e){}
+addEventListener('scroll',()=>{if(key)pos[key]=scrollY},{passive:true});
+addEventListener('pagehide',()=>{try{sessionStorage.setItem('pos',JSON.stringify(pos))}catch(e){}});
+function route(fresh){
+ const known=history.state&&history.state.key;
+ key=known||Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+ if(!known)history.replaceState({key},'');
+ const back=fresh?undefined:pos[key];
  let h=location.hash.replace(/^#\/?/,'');
  if(!h.includes('/')&&h in legacy&&!PAGES.some(p=>p[0]===h))h=legacy[h];
  const [pid,anchor]=h.split('/');
@@ -998,13 +1008,13 @@ function route(){
  nav.querySelectorAll('.links a.l').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+cur));
  nav.classList.remove('open');mb.setAttribute('aria-expanded','false');
  const t=anchor&&document.getElementById(anchor);
- if(t)t.scrollIntoView({behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});
+ if(back!==undefined)window.scrollTo({top:back,behavior:'instant'});else if(t)t.scrollIntoView({behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});
  const pg=PAGES.find(p=>p[0]===cur);document.title=pg?pg[1]+' · 오프더클락':'오프더클락';
  if(cur!=='home'&&!anchor){const h1=document.querySelector('[data-page="'+cur+'"] h1');if(h1){h1.tabIndex=-1;h1.style.outline='none';h1.focus({preventScroll:true})}}
 }
 addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
-addEventListener('hashchange',route);route();
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#/"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route();}});
+addEventListener('hashchange',()=>route());route();
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#/"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route(true);}});
 }
 </script>
 <script>
@@ -1038,7 +1048,8 @@ groups.forEach(g=>{
 });
 const fmt=(n,d)=>d?n.toFixed(d):Math.round(n).toLocaleString('ko-KR');
 function count(g){g.querySelectorAll(':scope>div>b').forEach(b=>{const t=b.firstChild;if(!t||t.nodeType!==3)return;const m=t.nodeValue.match(/^(\d[\d,]*)(.*)$/);if(!m)return;const end=+m[1].replace(/,/g,''),rest=m[2];if(!b.dataset.v)b.dataset.v=t.nodeValue;const t0=performance.now(),D=1100;const step=now=>{const k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3);t.nodeValue=fmt(end*e)+rest;if(k<1)requestAnimationFrame(step);else t.nodeValue=b.dataset.v};requestAnimationFrame(step)})}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target.classList.contains('mo-on')){const g=e.target;void g.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>{g.classList.add('mo-on');if(g.matches('.nums,.wins'))count(g)}))}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target.classList.contains('mo-on')){const g=e.target;void g.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>{g.classList.add('mo-on');if(g.matches('.nums,.wins'))count(g)}))}}),{threshold:0,rootMargin:'0px 0px -15% 0px'});
+// 비율(threshold)로 걸면 화면보다 훨씬 긴 구간(휴대폰의 회사 일지)은 영영 나타나지 않으므로 0으로 둔다
 const reset=()=>groups.forEach(g=>{io.unobserve(g);g.classList.remove('mo-on');if(!g.closest('[hidden]'))io.observe(g)});
 reset();addEventListener('hashchange',()=>requestAnimationFrame(reset));
 }
@@ -1046,7 +1057,7 @@ reset();addEventListener('hashchange',()=>requestAnimationFrame(reset));
 </script>
 <script>
 document.querySelectorAll('.pv').forEach(box=>{const v=box.querySelector('video'),b=box.querySelector('.pvs');
-b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'소리 켜기':'소리 끄기';b.setAttribute('aria-pressed',String(!v.muted));if(v.paused)v.play().catch(()=>{})});const pb=box.querySelector('.pvp');const sync=()=>{pb.textContent=v.paused?'재생':'멈춤'};v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();if(v.dataset.start)v.addEventListener('play',()=>{if(v.currentTime<1)v.currentTime=+v.dataset.start},{once:true});pb.addEventListener('click',()=>{if(v.paused){delete v.dataset.stop;v.play().catch(()=>{})}else{v.dataset.stop=1;v.pause()}});
+b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'소리 켜기':'소리 끄기';b.setAttribute('aria-pressed',String(!v.muted));if(v.paused){delete v.dataset.stop;v.play().catch(()=>{})}});const pb=box.querySelector('.pvp');const sync=()=>{pb.textContent=v.paused?'재생':'멈춤'};v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();if(v.dataset.start)v.addEventListener('play',()=>{if(v.currentTime<1)v.currentTime=+v.dataset.start},{once:true});pb.addEventListener('click',()=>{if(v.paused){delete v.dataset.stop;v.play().catch(()=>{})}else{v.dataset.stop=1;v.pause()}});
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!v.dataset.stop)v.play().catch(()=>{});else if(!e.isIntersecting)v.pause()}),{threshold:.4}).observe(v)}});
 </script>
