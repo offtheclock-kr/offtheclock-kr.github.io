@@ -612,7 +612,7 @@ h3,.div h3,.rule h3,.flow h3,.steps h3,.wins h3,.tiles b,.skills b,.vrules b,.do
 .applink{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:20px;padding:0 20px;border-radius:99px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
 .applink:hover{background:var(--ink);color:var(--bg)}
 .item h3.ih{display:flex;align-items:center;gap:14px}.aicon{width:56px;height:56px;border-radius:13px;flex:none;box-shadow:0 1px 2px rgba(0,0,0,.12)}@media(max-width:720px){.aicon{width:44px;height:44px;border-radius:10px}}
-.pv{position:relative;flex:none;align-self:flex-start;margin-top:6px}.pv video{display:block;height:calc(clamp(380px,46vw,560px) - clamp(28px,4vw,52px) - 34px);width:auto;max-width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;box-shadow:0 0 0 7px light-dark(#16161a,#3a3a38);background:#16161a}.pvb{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:6px}.pvb button{font:inherit;font-size:14px;font-weight:700;line-height:1;min-height:44px;padding:0 14px;border-radius:99px;border:0;background:rgba(22,22,26,.78);color:#fff;cursor:pointer;white-space:nowrap}.pv.wide{grid-column:1/-1;align-self:auto;margin:0}.pv.wide video{width:100%;height:auto;aspect-ratio:16/9;border-radius:22px;box-shadow:0 0 0 1px var(--line);background:#f2f2ee}.phones .pv+img{margin-top:60px}@media(max-width:720px){.pv.wide .pvb{position:static;transform:none;justify-content:center;margin-top:12px}.phones.g{gap:18px}.phones .pv+img{width:38%}}
+.pv{position:relative;flex:none;align-self:flex-start;margin-top:6px}.pv video{display:block;height:calc(clamp(380px,46vw,560px) - clamp(28px,4vw,52px) - 34px);width:auto;max-width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;box-shadow:0 0 0 7px light-dark(#16161a,#3a3a38);background:#16161a}.pvb{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:6px}.pvb button{font:inherit;font-size:14px;font-weight:700;line-height:1;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid light-dark(transparent,#3a3a38);background:rgba(22,22,26,.78);color:#fff;cursor:pointer;white-space:nowrap}.pv.wide{grid-column:1/-1;align-self:auto;margin:0}.pv.wide video{width:100%;height:auto;aspect-ratio:16/9;border-radius:22px;box-shadow:0 0 0 1px var(--line);background:#f2f2ee}.phones .pv+img{margin-top:60px}@media(max-width:720px){.pv.wide .pvb{position:static;transform:none;justify-content:center;margin-top:12px}.phones.g{gap:18px}.phones .pv+img{width:38%}}
 /* v12: 첫 화면의 만든 것들·최근 일지, 휴대폰 간격 */
 .home nav{--bg:#0d0d0d;--ink:#f2f2f0;--mute:#a9a9a5;--line:#2c2c2a;color:var(--ink)}
 .hh2{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap}
@@ -645,7 +645,7 @@ nav .links a.l{min-width:44px;text-align:center}
 @media(max-width:600px){.tiles .sh{display:block}.hvid figure{padding-bottom:12px}
 .hj li{grid-template-columns:minmax(0,1fr)}
 .journal ul{gap:14px}.journal li{border:0;padding:0}
-.phones img,.phones .pv+img{border-radius:18px}.phones img{width:43%}
+.phones img,.phones .pv+img{border-radius:18px}.phones{gap:20px}.phones img{width:43%}
 .phones.g{height:auto;padding-bottom:20px}.phones .pvb{position:static;transform:none;justify-content:center;margin-top:18px}}
 @media(max-width:480px){.item .facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.item .facts b{font-size:20px}}
 </style>
@@ -954,7 +954,7 @@ document.getElementById('hj').innerHTML=J.slice(0,3).map(([d,l])=>`<li><time>${d
 const OPEN=5;
 document.getElementById('journal').innerHTML=J.map(([d,l,r],i)=>`<div class="jd${r?' new':''}"${i<OPEN?'':' hidden'}><div class="jh"><time>${d}</time>${r?'<em>최신</em>':''}<small>${/–/.test(d)?'설립 전, 개인 프로젝트':`${l.length}건 · ${new Set(l.map(x=>x[0])).size}개 분야`}</small></div><ul>${l.map(([c,t])=>`<li class="c-${c}"><small>${CAT[c]}</small>${t}</li>`).join('')}</ul></div>`).join('');
 {const b=document.getElementById('jmore'),old=document.querySelectorAll('.jd[hidden]');
-b.textContent=`이전 기록 ${old.length}개 더 보기`;
+b.textContent=`이전 날짜 ${old.length}개 더 보기`;
 const open=()=>{old.forEach(e=>e.hidden=false);b.hidden=true;try{sessionStorage.setItem('jopen','1')}catch(e){}};
 b.addEventListener('click',()=>{open();old[0].tabIndex=-1;old[0].focus({preventScroll:true})});
 // 펼친 채 새로고침하면 읽던 위치가 맞도록 펼친 상태를 기억한다
